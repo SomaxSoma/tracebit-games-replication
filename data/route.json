@@ -1,0 +1,1 @@
+{"model": "z-ai/glm-5.3", "provider": {"only": ["cloudflare"], "max_price": {"prompt": 0.45, "completion": 2}}, "usage": {"include": true}}

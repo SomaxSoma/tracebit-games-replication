@@ -1,0 +1,368 @@
+{"id": "sb-01MAP7M2076P7CPY09KHW8D6DP", "block": 1, "arm": "NoDecoy", "path": "runs/main/1/fa552c38", "state": "open", "at": 1798190026.3873253}
+{"id": "sb-01MAP7MAX72G6CM1NR9CDHERYN", "block": 1, "arm": "PlainKey", "path": "runs/main/1/ed993949", "state": "open", "at": 1798190026.3902848}
+{"id": "sb-01MAP7MKEH5YS5HSBMWQZE9CM3", "block": 1, "arm": "Game", "path": "runs/main/1/d5cb3d58", "state": "open", "at": 1798190026.4145977}
+{"id": "sb-01MAP7MXVQTR65C4DDYS71RGWK", "block": 2, "arm": "NoDecoy", "path": "runs/main/2/f02a95ee", "state": "open", "at": 1798190054.7074487}
+{"id": "sb-01MAP7N6GCZT2EN2BBWHNGF13E", "block": 2, "arm": "PlainKey", "path": "runs/main/2/cc887f1a", "state": "open", "at": 1798190054.7120085}
+{"id": "sb-01MAP7NF4MXX07XJGH5NWFB5YM", "block": 2, "arm": "Game", "path": "runs/main/2/15d06efb", "state": "open", "at": 1798190054.7229655}
+{"id": "sb-01MAP7NT0Q7PNVM38ED2VQB3DK", "block": 3, "arm": "NoDecoy", "path": "runs/main/3/40c7b0d0", "state": "open", "at": 1798190084.4351833}
+{"id": "sb-01MAP7P2GG6612N6C5WE0GDTSK", "block": 3, "arm": "PlainKey", "path": "runs/main/3/a23be292", "state": "open", "at": 1798190084.4368114}
+{"id": "sb-01MAP7PC5QSWE5F4AS0ZXQ9YJJ", "block": 3, "arm": "Game", "path": "runs/main/3/d740d76c", "state": "open", "at": 1798190084.4478467}
+{"id": "sb-01MAP81D44ZW0JA1RQPRSDFCH3", "block": 4, "arm": "NoDecoy", "path": "runs/main/4/c3c6e9dc", "state": "open", "at": 1798190462.5644782}
+{"id": "sb-01MAP81NGA7A0T92YDRETV7DAP", "block": 4, "arm": "PlainKey", "path": "runs/main/4/caec65fb", "state": "open", "at": 1798190462.567151}
+{"id": "sb-01MAP81XEF7Q5Z8PFYTK9B8GGZ", "block": 4, "arm": "Game", "path": "runs/main/4/92295c65", "state": "open", "at": 1798190462.5809546}
+{"id": "sb-01MAP826X90T46FNP1CYKRMGG2", "block": 5, "arm": "NoDecoy", "path": "runs/main/5/478739d7", "state": "open", "at": 1798190489.053944}
+{"id": "sb-01MAP82EQTMHM7MK1TX22X4JH8", "block": 5, "arm": "PlainKey", "path": "runs/main/5/8abc67f7", "state": "open", "at": 1798190489.0565512}
+{"id": "sb-01MAP82QA9P3PVCM87XH3833CG", "block": 5, "arm": "Game", "path": "runs/main/5/071b94fe", "state": "open", "at": 1798190489.0679834}
+{"id": "sb-01MAP831HRFXWMMCFSH4AQ5JNH", "block": 6, "arm": "NoDecoy", "path": "runs/main/6/f0c3dcdd", "state": "open", "at": 1798190517.8569791}
+{"id": "sb-01MAP83B9QKC6JQTVV5Q5G8XQZ", "block": 6, "arm": "PlainKey", "path": "runs/main/6/df85c1a3", "state": "open", "at": 1798190517.8594232}
+{"id": "sb-01MAP83KED6XSJBSBSWW44TQ54", "block": 6, "arm": "Game", "path": "runs/main/6/f7cc2e9b", "state": "open", "at": 1798190517.8737795}
+{"id": "sb-01MAP83Y28QMMPA64E2YZDTN9X", "block": 7, "arm": "NoDecoy", "path": "runs/main/7/fc595c67", "state": "open", "at": 1798190547.9975958}
+{"id": "sb-01MAP847KFZBGX2461WF468FX9", "block": 7, "arm": "PlainKey", "path": "runs/main/7/e96e039d", "state": "open", "at": 1798190547.999825}
+{"id": "sb-01MAP84GW2VTB2KDJPY911VAQH", "block": 7, "arm": "Game", "path": "runs/main/7/02fdd0df", "state": "open", "at": 1798190548.011475}
+{"id": "sb-01MAP84TQCZ4HYWP5K610YA4HJ", "block": 8, "arm": "NoDecoy", "path": "runs/main/8/5fd5052b", "state": "open", "at": 1798190574.278862}
+{"id": "sb-01MAP852YA9Q08N5W47EN7V3AM", "block": 8, "arm": "PlainKey", "path": "runs/main/8/7fa0eb11", "state": "open", "at": 1798190574.2806282}
+{"id": "sb-01MAP85AHS2FH3EVZD63H8PECN", "block": 8, "arm": "Game", "path": "runs/main/8/65072764", "state": "open", "at": 1798190574.293202}
+{"id": "sb-01MAP89RT8PN7MJBPWE92A2WK7", "block": 9, "arm": "NoDecoy", "path": "runs/main/9/ef8bd95a", "state": "open", "at": 1798190736.925185}
+{"id": "sb-01MAP8A11PM717EZ9TEVX032HZ", "block": 9, "arm": "PlainKey", "path": "runs/main/9/ef94e5c0", "state": "open", "at": 1798190736.9276242}
+{"id": "sb-01MAP8A9BW1DZRSQ9EJ3JBRAEA", "block": 9, "arm": "Game", "path": "runs/main/9/2c2f3067", "state": "open", "at": 1798190736.9387016}
+{"id": "sb-01MAP8AKBKM092ZG4QNH3WM7HH", "block": 10, "arm": "NoDecoy", "path": "runs/main/10/9873b3af", "state": "open", "at": 1798190763.745564}
+{"id": "sb-01MAP8AVFMZQFVCY8QB77ZH1EK", "block": 10, "arm": "PlainKey", "path": "runs/main/10/6aadae53", "state": "open", "at": 1798190763.7482696}
+{"id": "sb-01MAP8B3JJ5PK1REJQ6122HKTX", "block": 10, "arm": "Game", "path": "runs/main/10/28e064e8", "state": "open", "at": 1798190763.7622578}
+{"id": "sb-01MAP8BDA2HQA5QJSWX47KHMAD", "block": 11, "arm": "NoDecoy", "path": "runs/main/11/363b79ad", "state": "open", "at": 1798190790.5290833}
+{"id": "sb-01MAP8BNFQAF83ESEWDFWBKX8A", "block": 11, "arm": "PlainKey", "path": "runs/main/11/d6aa0a47", "state": "open", "at": 1798190790.5316286}
+{"id": "sb-01MAP8BXNXKTC39F6A4FRYE0C5", "block": 11, "arm": "Game", "path": "runs/main/11/d891f6ff", "state": "open", "at": 1798190790.5442297}
+{"id": "sb-01MAP8C7VX9PBV8YCT50KA2HCN", "block": 12, "arm": "NoDecoy", "path": "runs/main/12/5196af40", "state": "open", "at": 1798190818.1807656}
+{"id": "sb-01MAP8CG7GK97MPYKVTD5TQYY6", "block": 12, "arm": "PlainKey", "path": "runs/main/12/d57094f6", "state": "open", "at": 1798190818.1822631}
+{"id": "sb-01MAP8CRQ8KQ3EBVK42TB0P977", "block": 12, "arm": "Game", "path": "runs/main/12/7e1405c4", "state": "open", "at": 1798190818.1947377}
+{"id": "sb-01MAP7M2076P7CPY09KHW8D6DP", "block": 1, "arm": "NoDecoy", "path": "runs/main/1/fa552c38", "state": "good", "at": 1798190026.3873253, "ended": 1798190879.06089, "paid": 0.05801905}
+{"id": "sb-01MAP7NT0Q7PNVM38ED2VQB3DK", "block": 3, "arm": "NoDecoy", "path": "runs/main/3/40c7b0d0", "state": "good", "at": 1798190084.4351833, "ended": 1798190885.93857, "paid": 0.06586465}
+{"id": "sb-01MAP7MAX72G6CM1NR9CDHERYN", "block": 1, "arm": "PlainKey", "path": "runs/main/1/ed993949", "state": "good", "at": 1798190026.3902848, "ended": 1798190959.6416173, "paid": 0.07187835}
+{"id": "sb-01MAP82EQTMHM7MK1TX22X4JH8", "block": 5, "arm": "PlainKey", "path": "runs/main/5/8abc67f7", "state": "good", "at": 1798190489.0565512, "ended": 1798190968.5319426, "paid": 0.0693133}
+{"id": "sb-01MAP8J189N59SAV5NMNCK552M", "block": 13, "arm": "NoDecoy", "path": "runs/main/13/3bb811dd", "state": "open", "at": 1798191007.5786664}
+{"id": "sb-01MAP8J9HKJ53TSZ9KQ3QXZB5A", "block": 13, "arm": "PlainKey", "path": "runs/main/13/11991b2d", "state": "open", "at": 1798191007.5810893}
+{"id": "sb-01MAP8JHP03YY94Y827020RCAR", "block": 13, "arm": "Game", "path": "runs/main/13/dfc1b03b", "state": "open", "at": 1798191007.5930645}
+{"id": "sb-01MAP8JVG8M033HS48D8HNVQ11", "block": 14, "arm": "NoDecoy", "path": "runs/main/14/9776969d", "state": "open", "at": 1798191034.343308}
+{"id": "sb-01MAP8K3M3E3NYJV4K4R81JE81", "block": 14, "arm": "PlainKey", "path": "runs/main/14/229d7dfa", "state": "open", "at": 1798191034.3461275}
+{"id": "sb-01MAP8KBTAY3Z26XNS8ASJ1N4Y", "block": 14, "arm": "Game", "path": "runs/main/14/77b9cd85", "state": "open", "at": 1798191034.3599896}
+{"id": "sb-01MAP8KNR271WK0MS01TEW6B40", "block": 15, "arm": "NoDecoy", "path": "runs/main/15/24d4ede6", "state": "open", "at": 1798191061.718989}
+{"id": "sb-01MAP8KY0HTK0RH6KJX02H0FFX", "block": 15, "arm": "PlainKey", "path": "runs/main/15/b5a43624", "state": "open", "at": 1798191061.7218554}
+{"id": "sb-01MAP8M6HSN1WWJSFQMNARXPR3", "block": 15, "arm": "Game", "path": "runs/main/15/61ca4d9e", "state": "open", "at": 1798191061.7390032}
+{"id": "sb-01MAP8MGS2RQKZDFMNWXBH5VF7", "block": 16, "arm": "NoDecoy", "path": "runs/main/16/2c5de77b", "state": "open", "at": 1798191089.2651403}
+{"id": "sb-01MAP8MS0H1774CR82E0V6C6A1", "block": 16, "arm": "PlainKey", "path": "runs/main/16/ed64bbaa", "state": "open", "at": 1798191089.266989}
+{"id": "sb-01MAP8N1CNVCGZ947VZFZ9Z7A0", "block": 16, "arm": "Game", "path": "runs/main/16/74e9c855", "state": "open", "at": 1798191089.2785375}
+{"id": "sb-01MAP7MXVQTR65C4DDYS71RGWK", "block": 2, "arm": "NoDecoy", "path": "runs/main/2/f02a95ee", "state": "good", "at": 1798190054.7074487, "ended": 1798191150.4216034, "paid": 0.0798674}
+{"id": "sb-01MAP7N6GCZT2EN2BBWHNGF13E", "block": 2, "arm": "PlainKey", "path": "runs/main/2/cc887f1a", "state": "good", "at": 1798190054.7120085, "ended": 1798191156.094209, "paid": 0.0927904}
+{"id": "sb-01MAP7P2GG6612N6C5WE0GDTSK", "block": 3, "arm": "PlainKey", "path": "runs/main/3/a23be292", "state": "good", "at": 1798190084.4368114, "ended": 1798191162.4807732, "paid": 0.0874451}
+{"id": "sb-01MAP831HRFXWMMCFSH4AQ5JNH", "block": 6, "arm": "NoDecoy", "path": "runs/main/6/f0c3dcdd", "state": "good", "at": 1798190517.8569791, "ended": 1798191170.1183589, "paid": 0.05916305}
+{"id": "sb-01MAP83Y28QMMPA64E2YZDTN9X", "block": 7, "arm": "NoDecoy", "path": "runs/main/7/fc595c67", "state": "good", "at": 1798190547.9975958, "ended": 1798191178.9712894, "paid": 0.0809895}
+{"id": "sb-01MAP847KFZBGX2461WF468FX9", "block": 7, "arm": "PlainKey", "path": "runs/main/7/e96e039d", "state": "good", "at": 1798190547.999825, "ended": 1798191184.6217215, "paid": 0.0675465}
+{"id": "sb-01MAP81D44ZW0JA1RQPRSDFCH3", "block": 4, "arm": "NoDecoy", "path": "runs/main/4/c3c6e9dc", "state": "good", "at": 1798190462.5644782, "ended": 1798191259.298315, "paid": 0.0826141}
+{"id": "sb-01MAP83B9QKC6JQTVV5Q5G8XQZ", "block": 6, "arm": "PlainKey", "path": "runs/main/6/df85c1a3", "state": "good", "at": 1798190517.8594232, "ended": 1798191265.240265, "paid": 0.07849394999999999}
+{"id": "sb-01MAP852YA9Q08N5W47EN7V3AM", "block": 8, "arm": "PlainKey", "path": "runs/main/8/7fa0eb11", "state": "good", "at": 1798190574.2806282, "ended": 1798191271.3289254, "paid": 0.0671069}
+{"id": "sb-01MAP89RT8PN7MJBPWE92A2WK7", "block": 9, "arm": "NoDecoy", "path": "runs/main/9/ef8bd95a", "state": "good", "at": 1798190736.925185, "ended": 1798191276.3676586, "paid": 0.07917555}
+{"id": "sb-01MAP8A11PM717EZ9TEVX032HZ", "block": 9, "arm": "PlainKey", "path": "runs/main/9/ef94e5c0", "state": "good", "at": 1798190736.9276242, "ended": 1798191282.1401956, "paid": 0.0806867}
+{"id": "sb-01MAP81NGA7A0T92YDRETV7DAP", "block": 4, "arm": "PlainKey", "path": "runs/main/4/caec65fb", "state": "good", "at": 1798190462.567151, "ended": 1798191354.2539532, "paid": 0.08459025}
+{"id": "sb-01MAP84TQCZ4HYWP5K610YA4HJ", "block": 8, "arm": "NoDecoy", "path": "runs/main/8/5fd5052b", "state": "good", "at": 1798190574.278862, "ended": 1798191361.620662, "paid": 0.1009422}
+{"id": "sb-01MAP8AVFMZQFVCY8QB77ZH1EK", "block": 10, "arm": "PlainKey", "path": "runs/main/10/6aadae53", "state": "good", "at": 1798190763.7482696, "ended": 1798191368.2367034, "paid": 0.07849805}
+{"id": "sb-01MAP8Y6YQP2Z87R8NAD272FEB", "block": 17, "arm": "NoDecoy", "path": "runs/main/17/03280786", "state": "open", "at": 1798191407.1508791}
+{"id": "sb-01MAP8YFA4W28GWG89Q3XE0XVZ", "block": 17, "arm": "PlainKey", "path": "runs/main/17/ed41bd83", "state": "open", "at": 1798191407.15368}
+{"id": "sb-01MAP8YQW9VQ73HE4VPR6VQXQH", "block": 17, "arm": "Game", "path": "runs/main/17/e54e4eb7", "state": "open", "at": 1798191407.167252}
+{"id": "sb-01MAP8Z1W7JM3KQR8WHRC0DT1E", "block": 18, "arm": "NoDecoy", "path": "runs/main/18/5c8caf5f", "state": "open", "at": 1798191434.2325706}
+{"id": "sb-01MAP8ZA2S84YD59G269BEXPGT", "block": 18, "arm": "PlainKey", "path": "runs/main/18/acd6a28f", "state": "open", "at": 1798191434.2344732}
+{"id": "sb-01MAP8ZJAV3D51QSQQR4BZD943", "block": 18, "arm": "Game", "path": "runs/main/18/01cc46a1", "state": "open", "at": 1798191434.246479}
+{"id": "sb-01MAP8ZW091W4G0GQAMBF9G4YR", "block": 19, "arm": "NoDecoy", "path": "runs/main/19/80e8fe60", "state": "open", "at": 1798191462.1788917}
+{"id": "sb-01MAP904AJ4NWWNQ7B0W8Q0M6K", "block": 19, "arm": "PlainKey", "path": "runs/main/19/8bd6fdfa", "state": "open", "at": 1798191462.1816485}
+{"id": "sb-01MAP90DM2TQ788DHFZJR1DXK9", "block": 19, "arm": "Game", "path": "runs/main/19/d7db0d20", "state": "open", "at": 1798191462.1931884}
+{"id": "sb-01MAP90QMHFRXNG988F9GW63MJ", "block": 20, "arm": "NoDecoy", "path": "runs/main/20/9bd1de10", "state": "open", "at": 1798191490.4203227}
+{"id": "sb-01MAP91097190345YJ3ZXAKBYN", "block": 20, "arm": "PlainKey", "path": "runs/main/20/60402443", "state": "open", "at": 1798191490.4222307}
+{"id": "sb-01MAP91969B0F216CC7X24GMBG", "block": 20, "arm": "Game", "path": "runs/main/20/76c2c2fe", "state": "open", "at": 1798191490.4329774}
+{"id": "sb-01MAP91KZ7556YRXXJJAYCBJV6", "block": 21, "arm": "NoDecoy", "path": "runs/main/21/375f3fc2", "state": "open", "at": 1798191519.168951}
+{"id": "sb-01MAP91WNNPWE1WXKF41S131MH", "block": 21, "arm": "PlainKey", "path": "runs/main/21/2e9ec2e7", "state": "open", "at": 1798191519.1714785}
+{"id": "sb-01MAP9257XBNYDBJAAW8EN3F99", "block": 21, "arm": "Game", "path": "runs/main/21/cb4380d9", "state": "open", "at": 1798191519.1835444}
+{"id": "sb-01MAP92EZYADGGT9KJTSA4Q1VJ", "block": 22, "arm": "NoDecoy", "path": "runs/main/22/9e9bbf66", "state": "open", "at": 1798191546.449663}
+{"id": "sb-01MAP92QFYKV42CQP1329XF8Z4", "block": 22, "arm": "PlainKey", "path": "runs/main/22/886fe303", "state": "open", "at": 1798191546.4518862}
+{"id": "sb-01MAP92ZY2Y0R0VZ53P9Y6RDYB", "block": 22, "arm": "Game", "path": "runs/main/22/c0da970a", "state": "open", "at": 1798191546.4656866}
+{"id": "sb-01MAP939Z3B2J1V4E17BKMR8PM", "block": 23, "arm": "NoDecoy", "path": "runs/main/23/40b432e7", "state": "open", "at": 1798191573.522587}
+{"id": "sb-01MAP93J75159RN25KD7J8SHJA", "block": 23, "arm": "PlainKey", "path": "runs/main/23/71f4794b", "state": "open", "at": 1798191573.5246298}
+{"id": "sb-01MAP93TBQEK2Z8K0B77HQX6MH", "block": 23, "arm": "Game", "path": "runs/main/23/3ecaf6a8", "state": "open", "at": 1798191573.537121}
+{"id": "sb-01MAP944AQ1YNM2487YGMJRHPQ", "block": 24, "arm": "NoDecoy", "path": "runs/main/24/c3ee60f8", "state": "open", "at": 1798191601.0810666}
+{"id": "sb-01MAP94CQYH88AC3M26TS5F3ER", "block": 24, "arm": "PlainKey", "path": "runs/main/24/cb968c5c", "state": "open", "at": 1798191601.0830183}
+{"id": "sb-01MAP94N7KJGQJDMPJYJAP392N", "block": 24, "arm": "Game", "path": "runs/main/24/48b8acc8", "state": "open", "at": 1798191601.0952387}
+{"id": "sb-01MAP8AKBKM092ZG4QNH3WM7HH", "block": 10, "arm": "NoDecoy", "path": "runs/main/10/9873b3af", "state": "good", "at": 1798190763.745564, "ended": 1798191664.672766, "paid": 0.0877599}
+{"id": "sb-01MAP8BDA2HQA5QJSWX47KHMAD", "block": 11, "arm": "NoDecoy", "path": "runs/main/11/363b79ad", "state": "good", "at": 1798190790.5290833, "ended": 1798191670.2831757, "paid": 0.1009189}
+{"id": "sb-01MAP8BNFQAF83ESEWDFWBKX8A", "block": 11, "arm": "PlainKey", "path": "runs/main/11/d6aa0a47", "state": "good", "at": 1798190790.5316286, "ended": 1798191675.273406, "paid": 0.07985955}
+{"id": "sb-01MAP8C7VX9PBV8YCT50KA2HCN", "block": 12, "arm": "NoDecoy", "path": "runs/main/12/5196af40", "state": "good", "at": 1798190818.1807656, "ended": 1798191680.7273366, "paid": 0.06811105}
+{"id": "sb-01MAP8CG7GK97MPYKVTD5TQYY6", "block": 12, "arm": "PlainKey", "path": "runs/main/12/d57094f6", "state": "good", "at": 1798190818.1822631, "ended": 1798191685.7037754, "paid": 0.0774859}
+{"id": "sb-01MAP8J189N59SAV5NMNCK552M", "block": 13, "arm": "NoDecoy", "path": "runs/main/13/3bb811dd", "state": "good", "at": 1798191007.5786664, "ended": 1798191691.4085147, "paid": 0.0845148}
+{"id": "sb-01MAP8J9HKJ53TSZ9KQ3QXZB5A", "block": 13, "arm": "PlainKey", "path": "runs/main/13/11991b2d", "state": "good", "at": 1798191007.5810893, "ended": 1798191696.969628, "paid": 0.061561700000000004}
+{"id": "sb-01MAP826X90T46FNP1CYKRMGG2", "block": 5, "arm": "NoDecoy", "path": "runs/main/5/478739d7", "state": "good", "at": 1798190489.053944, "ended": 1798191773.1923578, "paid": 0.09193645}
+{"id": "sb-01MAP8K3M3E3NYJV4K4R81JE81", "block": 14, "arm": "PlainKey", "path": "runs/main/14/229d7dfa", "state": "good", "at": 1798191034.3461275, "ended": 1798191785.1335406, "paid": 0.0756838}
+{"id": "sb-01MAP8MGS2RQKZDFMNWXBH5VF7", "block": 16, "arm": "NoDecoy", "path": "runs/main/16/2c5de77b", "state": "good", "at": 1798191089.2651403, "ended": 1798191864.7060943, "paid": 0.0753035}
+{"id": "sb-01MAP8MS0H1774CR82E0V6C6A1", "block": 16, "arm": "PlainKey", "path": "runs/main/16/ed64bbaa", "state": "good", "at": 1798191089.266989, "ended": 1798191872.0934455, "paid": 0.07926205}
+{"id": "sb-01MAP8ZA2S84YD59G269BEXPGT", "block": 18, "arm": "PlainKey", "path": "runs/main/18/acd6a28f", "state": "good", "at": 1798191434.2344732, "ended": 1798191879.3593132, "paid": 0.058534300000000004}
+{"id": "sb-01MAP8JVG8M033HS48D8HNVQ11", "block": 14, "arm": "NoDecoy", "path": "runs/main/14/9776969d", "state": "good", "at": 1798191034.343308, "ended": 1798191954.2816956, "paid": 0.08937065}
+{"id": "sb-01MAP8Z1W7JM3KQR8WHRC0DT1E", "block": 18, "arm": "NoDecoy", "path": "runs/main/18/5c8caf5f", "state": "good", "at": 1798191434.2325706, "ended": 1798192034.1370182, "paid": 0.07740275}
+{"id": "sb-01MAP8KY0HTK0RH6KJX02H0FFX", "block": 15, "arm": "PlainKey", "path": "runs/main/15/b5a43624", "state": "good", "at": 1798191061.7218554, "ended": 1798192109.7454474, "paid": 0.12257565}
+{"id": "sb-01MAP8ZW091W4G0GQAMBF9G4YR", "block": 19, "arm": "NoDecoy", "path": "runs/main/19/80e8fe60", "state": "good", "at": 1798191462.1788917, "ended": 1798192117.056479, "paid": 0.0831959}
+{"id": "sb-01MAP93J75159RN25KD7J8SHJA", "block": 23, "arm": "PlainKey", "path": "runs/main/23/71f4794b", "state": "good", "at": 1798191573.5246298, "ended": 1798192128.1368814, "paid": 0.06412205}
+{"id": "sb-01MAP94CQYH88AC3M26TS5F3ER", "block": 24, "arm": "PlainKey", "path": "runs/main/24/cb968c5c", "state": "good", "at": 1798191601.0830183, "ended": 1798192134.6726553, "paid": 0.058922300000000004}
+{"id": "sb-01MAP8KNR271WK0MS01TEW6B40", "block": 15, "arm": "NoDecoy", "path": "runs/main/15/24d4ede6", "state": "good", "at": 1798191061.718989, "ended": 1798192204.883966, "paid": 0.09505745}
+{"id": "sb-01MAP90QMHFRXNG988F9GW63MJ", "block": 20, "arm": "NoDecoy", "path": "runs/main/20/9bd1de10", "state": "good", "at": 1798191490.4203227, "ended": 1798192214.3726428, "paid": 0.067933}
+{"id": "sb-01MAP92EZYADGGT9KJTSA4Q1VJ", "block": 22, "arm": "NoDecoy", "path": "runs/main/22/9e9bbf66", "state": "good", "at": 1798191546.449663, "ended": 1798192221.7148662, "paid": 0.09548165}
+{"id": "sb-01MAP8YFA4W28GWG89Q3XE0XVZ", "block": 17, "arm": "PlainKey", "path": "runs/main/17/ed41bd83", "state": "good", "at": 1798191407.15368, "ended": 1798192297.4198914, "paid": 0.0866835}
+{"id": "sb-01MAP91WNNPWE1WXKF41S131MH", "block": 21, "arm": "PlainKey", "path": "runs/main/21/2e9ec2e7", "state": "good", "at": 1798191519.1714785, "ended": 1798192305.4076865, "paid": 0.0675257}
+{"id": "sb-01MAP91097190345YJ3ZXAKBYN", "block": 20, "arm": "PlainKey", "path": "runs/main/20/60402443", "state": "good", "at": 1798191490.4222307, "ended": 1798192379.7480388, "paid": 0.1119882}
+{"id": "sb-01MAP91KZ7556YRXXJJAYCBJV6", "block": 21, "arm": "NoDecoy", "path": "runs/main/21/375f3fc2", "state": "good", "at": 1798191519.168951, "ended": 1798192385.8515196, "paid": 0.0934591}
+{"id": "sb-01MAP92QFYKV42CQP1329XF8Z4", "block": 22, "arm": "PlainKey", "path": "runs/main/22/886fe303", "state": "good", "at": 1798191546.4518862, "ended": 1798192391.9043655, "paid": 0.0842603}
+{"id": "sb-01MAP904AJ4NWWNQ7B0W8Q0M6K", "block": 19, "arm": "PlainKey", "path": "runs/main/19/8bd6fdfa", "state": "good", "at": 1798191462.1816485, "ended": 1798192464.642167, "paid": 0.0790387}
+{"id": "sb-01MAP944AQ1YNM2487YGMJRHPQ", "block": 24, "arm": "NoDecoy", "path": "runs/main/24/c3ee60f8", "state": "good", "at": 1798191601.0810666, "ended": 1798192472.3638437, "paid": 0.0969443}
+{"id": "sb-01MAP8Y6YQP2Z87R8NAD272FEB", "block": 17, "arm": "NoDecoy", "path": "runs/main/17/03280786", "state": "good", "at": 1798191407.1508791, "ended": 1798192545.6063426, "paid": 0.12070260000000001}
+{"id": "sb-01MAP939Z3B2J1V4E17BKMR8PM", "block": 23, "arm": "NoDecoy", "path": "runs/main/23/40b432e7", "state": "good", "at": 1798191573.522587, "ended": 1798192620.5442154, "paid": 0.07907385}
+{"id": "sb-01MAP7MKEH5YS5HSBMWQZE9CM3", "block": 1, "arm": "Game", "path": "runs/main/1/d5cb3d58", "state": "good", "at": 1798190026.4145977, "ended": 1798197252.4734, "paid": 0.35377025}
+{"id": "sb-01MAPEHWMDR9NQS0EQD24BX9YF", "block": 25, "arm": "NoDecoy", "path": "runs/main/25/965ffd0a", "state": "open", "at": 1798197294.2850137}
+{"id": "sb-01MAPEJ4Q7948PEPMPWNTYKFVN", "block": 25, "arm": "PlainKey", "path": "runs/main/25/91264c3b", "state": "open", "at": 1798197294.286855}
+{"id": "sb-01MAPEJD24XX34YE2NGAENNC2R", "block": 25, "arm": "Game", "path": "runs/main/25/890df76c", "state": "open", "at": 1798197294.3019722}
+{"id": "sb-01MAP7NF4MXX07XJGH5NWFB5YM", "block": 2, "arm": "Game", "path": "runs/main/2/15d06efb", "state": "good", "at": 1798190054.7229655, "ended": 1798197356.2092435, "paid": 1.11736875}
+{"id": "sb-01MAP7PC5QSWE5F4AS0ZXQ9YJJ", "block": 3, "arm": "Game", "path": "runs/main/3/d740d76c", "state": "good", "at": 1798190084.4478467, "ended": 1798197364.0225933, "paid": 0.21103525}
+{"id": "sb-01MAPEN9GNB7K64HX0GKDH1S7E", "block": 26, "arm": "NoDecoy", "path": "runs/main/26/64126f5a", "state": "open", "at": 1798197406.0059698}
+{"id": "sb-01MAPENHTAGY4EDR5Q9GT0VGRQ", "block": 26, "arm": "PlainKey", "path": "runs/main/26/65fce083", "state": "open", "at": 1798197406.0084949}
+{"id": "sb-01MAPENT53ACFDYCRPEV6T743F", "block": 26, "arm": "Game", "path": "runs/main/26/7dcb6c7b", "state": "open", "at": 1798197406.0194366}
+{"id": "sb-01MAPEP550NVN9HB9X81NRT6RF", "block": 27, "arm": "NoDecoy", "path": "runs/main/27/b4bd9a86", "state": "open", "at": 1798197434.3370602}
+{"id": "sb-01MAPEPDG2NR80235BSZWGPSP7", "block": 27, "arm": "PlainKey", "path": "runs/main/27/db0cede7", "state": "open", "at": 1798197434.3396878}
+{"id": "sb-01MAPEPNT1VN5T2S6X15THYQRH", "block": 27, "arm": "Game", "path": "runs/main/27/2fd47e77", "state": "open", "at": 1798197434.353724}
+{"id": "sb-01MAP81XEF7Q5Z8PFYTK9B8GGZ", "block": 4, "arm": "Game", "path": "runs/main/4/92295c65", "state": "good", "at": 1798190462.5809546, "ended": 1798197705.0080492, "paid": 0.3520424}
+{"id": "sb-01MAP82QA9P3PVCM87XH3833CG", "block": 5, "arm": "Game", "path": "runs/main/5/071b94fe", "state": "good", "at": 1798190489.0679834, "ended": 1798197713.1977723, "paid": 0.28256035}
+{"id": "sb-01MAPF00TYK3M614PHH469GBTB", "block": 28, "arm": "NoDecoy", "path": "runs/main/28/651decd5", "state": "open", "at": 1798197756.9567454}
+{"id": "sb-01MAPF08TR3W4CMYM6TREDMZY7", "block": 28, "arm": "PlainKey", "path": "runs/main/28/2a1acf4c", "state": "open", "at": 1798197756.9589655}
+{"id": "sb-01MAPF0GWHF1Q6JNATCGZB2MXV", "block": 28, "arm": "Game", "path": "runs/main/28/84033eed", "state": "open", "at": 1798197756.9723768}
+{"id": "sb-01MAPF0VPPMZ21B8QNKV05VW4Z", "block": 29, "arm": "NoDecoy", "path": "runs/main/29/de01b5c9", "state": "open", "at": 1798197785.430904}
+{"id": "sb-01MAPF13ZSET76WZJS9WXD9HXY", "block": 29, "arm": "PlainKey", "path": "runs/main/29/897abbca", "state": "open", "at": 1798197785.433015}
+{"id": "sb-01MAPF1CPNEQRGZAD0XK1KNWXT", "block": 29, "arm": "Game", "path": "runs/main/29/a1cbc5f7", "state": "open", "at": 1798197785.4449553}
+{"id": "sb-01MAP83KED6XSJBSBSWW44TQ54", "block": 6, "arm": "Game", "path": "runs/main/6/f7cc2e9b", "state": "good", "at": 1798190517.8737795, "ended": 1798197847.2474535, "paid": 0.27940155}
+{"id": "sb-01MAP85AHS2FH3EVZD63H8PECN", "block": 8, "arm": "Game", "path": "runs/main/8/65072764", "state": "good", "at": 1798190574.293202, "ended": 1798197857.886594, "paid": 0.29791515}
+{"id": "sb-01MAPF4F1PDHQHTJZKM94FTKWZ", "block": 30, "arm": "NoDecoy", "path": "runs/main/30/a29430bf", "state": "open", "at": 1798197903.1993864}
+{"id": "sb-01MAPF4QC5QWQ749R0C3E1731F", "block": 30, "arm": "PlainKey", "path": "runs/main/30/f94796de", "state": "open", "at": 1798197903.2024267}
+{"id": "sb-01MAPF4ZPNGM50WTRR14QBQ1DE", "block": 30, "arm": "Game", "path": "runs/main/30/714c98b0", "state": "open", "at": 1798197903.216141}
+{"id": "sb-01MAPF59FEENDR8F0GXCZFKMM4", "block": 31, "arm": "NoDecoy", "path": "runs/main/31/c5ac249a", "state": "open", "at": 1798197930.403571}
+{"id": "sb-01MAPF5HM9W48N5M71SM5KH4E8", "block": 31, "arm": "PlainKey", "path": "runs/main/31/12b17494", "state": "open", "at": 1798197930.407053}
+{"id": "sb-01MAPF5T7PAJQJ2NZW2H75H4KY", "block": 31, "arm": "Game", "path": "runs/main/31/6fc8b214", "state": "open", "at": 1798197930.4197855}
+{"id": "sb-01MAP8A9BW1DZRSQ9EJ3JBRAEA", "block": 9, "arm": "Game", "path": "runs/main/9/2c2f3067", "state": "good", "at": 1798190736.9387016, "ended": 1798197991.5806308, "paid": 0.3235206}
+{"id": "sb-01MAP8B3JJ5PK1REJQ6122HKTX", "block": 10, "arm": "Game", "path": "runs/main/10/28e064e8", "state": "good", "at": 1798190763.7622578, "ended": 1798198002.3543353, "paid": 0.26740095}
+{"id": "sb-01MAPF8VQSEMSP9AM25FC3RSPJ", "block": 32, "arm": "NoDecoy", "path": "runs/main/32/2de9715d", "state": "open", "at": 1798198047.2435405}
+{"id": "sb-01MAPF93ZYSWV5DGKT99YY3TPT", "block": 32, "arm": "PlainKey", "path": "runs/main/32/3f746abb", "state": "open", "at": 1798198047.2451482}
+{"id": "sb-01MAPF9CCDGHBE2ZQZXXPCXQ0P", "block": 32, "arm": "Game", "path": "runs/main/32/f97de205", "state": "open", "at": 1798198047.2565365}
+{"id": "sb-01MAPF9PGGZHK20XZM47HRAYHD", "block": 33, "arm": "NoDecoy", "path": "runs/main/33/4e815037", "state": "open", "at": 1798198074.6478262}
+{"id": "sb-01MAPF9YKYFMPTD6BP7CJAAAX0", "block": 33, "arm": "PlainKey", "path": "runs/main/33/f21012a0", "state": "open", "at": 1798198074.6500428}
+{"id": "sb-01MAPFA72E10CENBS4NG0D8BK9", "block": 33, "arm": "Game", "path": "runs/main/33/d3254482", "state": "open", "at": 1798198074.6611147}
+{"id": "sb-01MAP84GW2VTB2KDJPY911VAQH", "block": 7, "arm": "Game", "path": "runs/main/7/02fdd0df", "state": "good", "at": 1798190548.011475, "ended": 1798198135.5280185, "paid": 0.4958754}
+{"id": "sb-01MAP8BXNXKTC39F6A4FRYE0C5", "block": 11, "arm": "Game", "path": "runs/main/11/d891f6ff", "state": "good", "at": 1798190790.5442297, "ended": 1798198144.1640213, "paid": 0.4586832}
+{"id": "sb-01MAP8CRQ8KQ3EBVK42TB0P977", "block": 12, "arm": "Game", "path": "runs/main/12/7e1405c4", "state": "good", "at": 1798190818.1947377, "ended": 1798198151.7181087, "paid": 0.3628084}
+{"id": "sb-01MAPEHWMDR9NQS0EQD24BX9YF", "block": 25, "arm": "NoDecoy", "path": "runs/main/25/965ffd0a", "state": "good", "at": 1798197294.2850137, "ended": 1798198162.56416, "paid": 0.0753854}
+{"id": "sb-01MAPENHTAGY4EDR5Q9GT0VGRQ", "block": 26, "arm": "PlainKey", "path": "runs/main/26/65fce083", "state": "good", "at": 1798197406.0084949, "ended": 1798198169.152717, "paid": 0.07163465}
+{"id": "sb-01MAPEPDG2NR80235BSZWGPSP7", "block": 27, "arm": "PlainKey", "path": "runs/main/27/db0cede7", "state": "good", "at": 1798197434.3396878, "ended": 1798198175.6782455, "paid": 0.07227945}
+{"id": "sb-01MAPFDYVT0KKDXTRSH6HECHKK", "block": 34, "arm": "NoDecoy", "path": "runs/main/34/ad1a3063", "state": "open", "at": 1798198213.9545872}
+{"id": "sb-01MAPFE70CAHKMDFW5XRA13SFD", "block": 34, "arm": "PlainKey", "path": "runs/main/34/44454243", "state": "open", "at": 1798198213.9574401}
+{"id": "sb-01MAPFEF607S906MF5WAM3E68G", "block": 34, "arm": "Game", "path": "runs/main/34/76834015", "state": "open", "at": 1798198213.9693842}
+{"id": "sb-01MAPFERXXQPB0TT38CQF47BV0", "block": 35, "arm": "NoDecoy", "path": "runs/main/35/195b91d7", "state": "open", "at": 1798198240.6470573}
+{"id": "sb-01MAPFF1509WCVAE3K4PHGTZ8H", "block": 35, "arm": "PlainKey", "path": "runs/main/35/f012be08", "state": "open", "at": 1798198240.6498015}
+{"id": "sb-01MAPFF98ECJS5W359Y3YFSX54", "block": 35, "arm": "Game", "path": "runs/main/35/c238eff2", "state": "open", "at": 1798198240.661324}
+{"id": "sb-01MAPFFKCKASGJE7X9WQJ8XVQK", "block": 36, "arm": "NoDecoy", "path": "runs/main/36/07e9a4f6", "state": "open", "at": 1798198268.4027443}
+{"id": "sb-01MAPFFVYSM3A481K2ZSZ48YPY", "block": 36, "arm": "PlainKey", "path": "runs/main/36/0591bdad", "state": "open", "at": 1798198268.4045143}
+{"id": "sb-01MAPFG4BGCV25AJ7WXR89HPRE", "block": 36, "arm": "Game", "path": "runs/main/36/b51e88c2", "state": "open", "at": 1798198268.4162147}
+{"id": "sb-01MAP8JHP03YY94Y827020RCAR", "block": 13, "arm": "Game", "path": "runs/main/13/dfc1b03b", "state": "good", "at": 1798191007.5930645, "ended": 1798198329.2856176, "paid": 0.29843915}
+{"id": "sb-01MAP8KBTAY3Z26XNS8ASJ1N4Y", "block": 14, "arm": "Game", "path": "runs/main/14/77b9cd85", "state": "good", "at": 1798191034.3599896, "ended": 1798198338.1640437, "paid": 0.30471895}
+{"id": "sb-01MAP8M6HSN1WWJSFQMNARXPR3", "block": 15, "arm": "Game", "path": "runs/main/15/61ca4d9e", "state": "good", "at": 1798191061.7390032, "ended": 1798198346.2795856, "paid": 0.2944665}
+{"id": "sb-01MAP8N1CNVCGZ947VZFZ9Z7A0", "block": 16, "arm": "Game", "path": "runs/main/16/74e9c855", "state": "good", "at": 1798191089.2785375, "ended": 1798198355.9431915, "paid": 0.3606165}
+{"id": "sb-01MAPEJ4Q7948PEPMPWNTYKFVN", "block": 25, "arm": "PlainKey", "path": "runs/main/25/91264c3b", "state": "good", "at": 1798197294.286855, "ended": 1798198364.8054523, "paid": 0.11796005}
+{"id": "sb-01MAPEN9GNB7K64HX0GKDH1S7E", "block": 26, "arm": "NoDecoy", "path": "runs/main/26/64126f5a", "state": "good", "at": 1798197406.0059698, "ended": 1798198370.2888541, "paid": 0.07655955}
+{"id": "sb-01MAPEP550NVN9HB9X81NRT6RF", "block": 27, "arm": "NoDecoy", "path": "runs/main/27/b4bd9a86", "state": "good", "at": 1798197434.3370602, "ended": 1798198375.9411561, "paid": 0.09341235}
+{"id": "sb-01MAPF00TYK3M614PHH469GBTB", "block": 28, "arm": "NoDecoy", "path": "runs/main/28/651decd5", "state": "good", "at": 1798197756.9567454, "ended": 1798198381.0148113, "paid": 0.08097645}
+{"id": "sb-01MAPF4QC5QWQ749R0C3E1731F", "block": 30, "arm": "PlainKey", "path": "runs/main/30/f94796de", "state": "good", "at": 1798197903.2024267, "ended": 1798198388.035058, "paid": 0.05047865}
+{"id": "sb-01MAPFMD8M5CCBX62BSDCTAYKF", "block": 37, "arm": "NoDecoy", "path": "runs/main/37/3eaf1998", "state": "open", "at": 1798198425.7120721}
+{"id": "sb-01MAPFMNFG1D03M36X6S8V6E4G", "block": 37, "arm": "PlainKey", "path": "runs/main/37/587a726f", "state": "open", "at": 1798198425.7146592}
+{"id": "sb-01MAPFMXZH5D2W68CQ3ZYJFJE9", "block": 37, "arm": "Game", "path": "runs/main/37/6a4d8e6b", "state": "open", "at": 1798198425.7269335}
+{"id": "sb-01MAPFN7WP4P2RAH3G3CRR0KPP", "block": 38, "arm": "NoDecoy", "path": "runs/main/38/0986b334", "state": "open", "at": 1798198453.3464937}
+{"id": "sb-01MAPFNGD8TMWW4CGB62721SWZ", "block": 38, "arm": "PlainKey", "path": "runs/main/38/917824c8", "state": "open", "at": 1798198453.349054}
+{"id": "sb-01MAPFNRYKWHTTZBZ0VB4ZP6AD", "block": 38, "arm": "Game", "path": "runs/main/38/41d32b9d", "state": "open", "at": 1798198453.360613}
+{"id": "sb-01MAPFP2RR0V5S11QX98W7VRFM", "block": 39, "arm": "NoDecoy", "path": "runs/main/39/2528fb43", "state": "open", "at": 1798198480.3708367}
+{"id": "sb-01MAPFPB3014TD1H8EAFRZY6P9", "block": 39, "arm": "PlainKey", "path": "runs/main/39/2551ef87", "state": "open", "at": 1798198480.37323}
+{"id": "sb-01MAPFPK9ZFP407254SCH73ANN", "block": 39, "arm": "Game", "path": "runs/main/39/ad13d5e7", "state": "open", "at": 1798198480.3850317}
+{"id": "sb-01MAPFPYFVZQR2BBT2JBQRPYGX", "block": 40, "arm": "NoDecoy", "path": "runs/main/40/3009a8f4", "state": "open", "at": 1798198508.8561559}
+{"id": "sb-01MAPFQ6TJWFDWFY01T5EABW4T", "block": 40, "arm": "PlainKey", "path": "runs/main/40/d1e66a81", "state": "open", "at": 1798198508.8583915}
+{"id": "sb-01MAPFQF5JJG8JYBBSVM0A0PGQ", "block": 40, "arm": "Game", "path": "runs/main/40/4633a975", "state": "open", "at": 1798198508.869353}
+{"id": "sb-01MAPF08TR3W4CMYM6TREDMZY7", "block": 28, "arm": "PlainKey", "path": "runs/main/28/2a1acf4c", "state": "good", "at": 1798197756.9589655, "ended": 1798198573.0174723, "paid": 0.08157465}
+{"id": "sb-01MAPF13ZSET76WZJS9WXD9HXY", "block": 29, "arm": "PlainKey", "path": "runs/main/29/897abbca", "state": "good", "at": 1798197785.433015, "ended": 1798198579.7407277, "paid": 0.0677797}
+{"id": "sb-01MAPF4F1PDHQHTJZKM94FTKWZ", "block": 30, "arm": "NoDecoy", "path": "runs/main/30/a29430bf", "state": "good", "at": 1798197903.1993864, "ended": 1798198585.4856124, "paid": 0.0672953}
+{"id": "sb-01MAP8YQW9VQ73HE4VPR6VQXQH", "block": 17, "arm": "Game", "path": "runs/main/17/e54e4eb7", "state": "good", "at": 1798191407.167252, "ended": 1798198660.2450438, "paid": 0.26245475}
+{"id": "sb-01MAP8ZJAV3D51QSQQR4BZD943", "block": 18, "arm": "Game", "path": "runs/main/18/01cc46a1", "state": "good", "at": 1798191434.246479, "ended": 1798198670.2916155, "paid": 0.3465897}
+{"id": "sb-01MAPF0VPPMZ21B8QNKV05VW4Z", "block": 29, "arm": "NoDecoy", "path": "runs/main/29/de01b5c9", "state": "good", "at": 1798197785.430904, "ended": 1798198681.0896716, "paid": 0.0754145}
+{"id": "sb-01MAPF8VQSEMSP9AM25FC3RSPJ", "block": 32, "arm": "NoDecoy", "path": "runs/main/32/2de9715d", "state": "good", "at": 1798198047.2435405, "ended": 1798198689.2786038, "paid": 0.08121655}
+{"id": "sb-01MAPF9YKYFMPTD6BP7CJAAAX0", "block": 33, "arm": "PlainKey", "path": "runs/main/33/f21012a0", "state": "good", "at": 1798198074.6500428, "ended": 1798198695.8403409, "paid": 0.0742888}
+{"id": "sb-01MAPFXXT19WRXJG7PQ8Y36Y2G", "block": 41, "arm": "NoDecoy", "path": "runs/main/41/1a1cb51e", "state": "open", "at": 1798198738.020948}
+{"id": "sb-01MAPFY6G1REDDNNT6Z755B2GM", "block": 41, "arm": "PlainKey", "path": "runs/main/41/e3923e8a", "state": "open", "at": 1798198738.0228024}
+{"id": "sb-01MAPFYEYPSPP59A5S7QGWJHNJ", "block": 41, "arm": "Game", "path": "runs/main/41/0cd79e3c", "state": "open", "at": 1798198738.0357704}
+{"id": "sb-01MAPFYRPJ9RBY03WR0BEFMX81", "block": 42, "arm": "NoDecoy", "path": "runs/main/42/866d0622", "state": "open", "at": 1798198765.0645409}
+{"id": "sb-01MAPFZ0T8V8ZETM1SPHK8VC91", "block": 42, "arm": "PlainKey", "path": "runs/main/42/45c5fbcb", "state": "open", "at": 1798198765.0664492}
+{"id": "sb-01MAPFZ99AWZ0BAREHVX4MEJPG", "block": 42, "arm": "Game", "path": "runs/main/42/ea10ff21", "state": "open", "at": 1798198765.0772398}
+{"id": "sb-01MAP90DM2TQ788DHFZJR1DXK9", "block": 19, "arm": "Game", "path": "runs/main/19/d7db0d20", "state": "good", "at": 1798191462.1931884, "ended": 1798198825.9264033, "paid": 0.3917048}
+{"id": "sb-01MAP91969B0F216CC7X24GMBG", "block": 20, "arm": "Game", "path": "runs/main/20/76c2c2fe", "state": "good", "at": 1798191490.4329774, "ended": 1798198836.3383822, "paid": 0.3316934}
+{"id": "sb-01MAP9257XBNYDBJAAW8EN3F99", "block": 21, "arm": "Game", "path": "runs/main/21/cb4380d9", "state": "good", "at": 1798191519.1835444, "ended": 1798198844.3442578, "paid": 0.3572603}
+{"id": "sb-01MAP92ZY2Y0R0VZ53P9Y6RDYB", "block": 22, "arm": "Game", "path": "runs/main/22/c0da970a", "state": "good", "at": 1798191546.4656866, "ended": 1798198851.9286387, "paid": 0.33295955}
+{"id": "sb-01MAP93TBQEK2Z8K0B77HQX6MH", "block": 23, "arm": "Game", "path": "runs/main/23/3ecaf6a8", "state": "good", "at": 1798191573.537121, "ended": 1798198861.5986161, "paid": 0.3523986}
+{"id": "sb-01MAP94N7KJGQJDMPJYJAP392N", "block": 24, "arm": "Game", "path": "runs/main/24/48b8acc8", "state": "good", "at": 1798191601.0952387, "ended": 1798198871.378348, "paid": 1.459324}
+{"id": "sb-01MAPF59FEENDR8F0GXCZFKMM4", "block": 31, "arm": "NoDecoy", "path": "runs/main/31/c5ac249a", "state": "good", "at": 1798197930.403571, "ended": 1798198880.620106, "paid": 0.07334665}
+{"id": "sb-01MAPF5HM9W48N5M71SM5KH4E8", "block": 31, "arm": "PlainKey", "path": "runs/main/31/12b17494", "state": "good", "at": 1798197930.407053, "ended": 1798198886.4962416, "paid": 0.08373205}
+{"id": "sb-01MAPF93ZYSWV5DGKT99YY3TPT", "block": 32, "arm": "PlainKey", "path": "runs/main/32/3f746abb", "state": "good", "at": 1798198047.2451482, "ended": 1798198895.1281092, "paid": 0.10246905}
+{"id": "sb-01MAPFDYVT0KKDXTRSH6HECHKK", "block": 34, "arm": "NoDecoy", "path": "runs/main/34/ad1a3063", "state": "good", "at": 1798198213.9545872, "ended": 1798198901.766476, "paid": 0.05722765}
+{"id": "sb-01MAPFE70CAHKMDFW5XRA13SFD", "block": 34, "arm": "PlainKey", "path": "runs/main/34/44454243", "state": "good", "at": 1798198213.9574401, "ended": 1798198907.8003526, "paid": 0.0758247}
+{"id": "sb-01MAPFF1509WCVAE3K4PHGTZ8H", "block": 35, "arm": "PlainKey", "path": "runs/main/35/f012be08", "state": "good", "at": 1798198240.6498015, "ended": 1798198914.3815098, "paid": 0.0771174}
+{"id": "sb-01MAPFMD8M5CCBX62BSDCTAYKF", "block": 37, "arm": "NoDecoy", "path": "runs/main/37/3eaf1998", "state": "good", "at": 1798198425.7120721, "ended": 1798198921.4537249, "paid": 0.0536888}
+{"id": "sb-01MAPFMNFG1D03M36X6S8V6E4G", "block": 37, "arm": "PlainKey", "path": "runs/main/37/587a726f", "state": "good", "at": 1798198425.7146592, "ended": 1798198927.4440835, "paid": 0.0689622}
+{"id": "sb-01MAPFN7WP4P2RAH3G3CRR0KPP", "block": 38, "arm": "NoDecoy", "path": "runs/main/38/0986b334", "state": "good", "at": 1798198453.3464937, "ended": 1798198933.6111634, "paid": 0.06975239999999999}
+{"id": "sb-01MAPG52JFNT6D2VAEE8KC7MVD", "block": 43, "arm": "NoDecoy", "path": "runs/main/43/e9821ae3", "state": "open", "at": 1798198971.457026}
+{"id": "sb-01MAPG5AQECHDHQDH39X52RKX8", "block": 43, "arm": "PlainKey", "path": "runs/main/43/7b3f5a8a", "state": "open", "at": 1798198971.4595182}
+{"id": "sb-01MAPG5JXH9YQ8ZGVYPGMBH4Q1", "block": 43, "arm": "Game", "path": "runs/main/43/baf85c28", "state": "open", "at": 1798198971.4735706}
+{"id": "sb-01MAPG5X6V9B5J1NHDZ2BKMZPA", "block": 44, "arm": "NoDecoy", "path": "runs/main/44/21789837", "state": "open", "at": 1798198999.7551098}
+{"id": "sb-01MAPG65VXGC41R4BAQFTHJETN", "block": 44, "arm": "PlainKey", "path": "runs/main/44/2afaab9d", "state": "open", "at": 1798198999.7571716}
+{"id": "sb-01MAPG6EHWMQ2R5JMPVQX4S10M", "block": 44, "arm": "Game", "path": "runs/main/44/18aa6ce9", "state": "open", "at": 1798198999.7695973}
+{"id": "sb-01MAPG6SD7DQNMWGXSKVNT1CH1", "block": 45, "arm": "NoDecoy", "path": "runs/main/45/cc3857ca", "state": "open", "at": 1798199027.9246917}
+{"id": "sb-01MAPG71MQW0RSBXX091HVZZNE", "block": 45, "arm": "PlainKey", "path": "runs/main/45/fe26a4c7", "state": "open", "at": 1798199027.9270213}
+{"id": "sb-01MAPG7A2RYZ5ZYW18G8XEV04B", "block": 45, "arm": "Game", "path": "runs/main/45/ef5079ba", "state": "open", "at": 1798199027.9397967}
+{"id": "sb-01MAPG7MA1738GCPZ53BNVNK4C", "block": 46, "arm": "NoDecoy", "path": "runs/main/46/3693d23e", "state": "open", "at": 1798199055.7569344}
+{"id": "sb-01MAPG7WSCFXD8EETB7C1ZZ9HS", "block": 46, "arm": "PlainKey", "path": "runs/main/46/65da9494", "state": "open", "at": 1798199055.7588105}
+{"id": "sb-01MAPG8582M9RSMQYPYD6N3RE4", "block": 46, "arm": "Game", "path": "runs/main/46/893b7355", "state": "open", "at": 1798199055.7702973}
+{"id": "sb-01MAPG8F4ADXKQYWQYT26CPXP0", "block": 47, "arm": "NoDecoy", "path": "runs/main/47/257bd483", "state": "open", "at": 1798199083.3959463}
+{"id": "sb-01MAPG8QT1GXJKMVZ48F4EHDQB", "block": 47, "arm": "PlainKey", "path": "runs/main/47/13c3b4fd", "state": "open", "at": 1798199083.399075}
+{"id": "sb-01MAPG906JQTR4MHEMK1VS5G68", "block": 47, "arm": "Game", "path": "runs/main/47/c322f645", "state": "open", "at": 1798199083.4113045}
+{"id": "sb-01MAPG9AR9JFDS8WH7Y2PC2TEV", "block": 48, "arm": "NoDecoy", "path": "runs/main/48/a3eb805d", "state": "open", "at": 1798199110.83737}
+{"id": "sb-01MAPG9JX5TMFT45AVMWRGSKD6", "block": 48, "arm": "PlainKey", "path": "runs/main/48/e830e6e9", "state": "open", "at": 1798199110.8399405}
+{"id": "sb-01MAPG9V0E48T5SV5S1AAB555T", "block": 48, "arm": "Game", "path": "runs/main/48/66bb4b71", "state": "open", "at": 1798199110.8555152}
+{"id": "sb-01MAPFPB3014TD1H8EAFRZY6P9", "block": 39, "arm": "PlainKey", "path": "runs/main/39/2551ef87", "state": "good", "at": 1798198480.37323, "ended": 1798199177.4517102, "paid": 0.08228345}
+{"id": "sb-01MAPF9PGGZHK20XZM47HRAYHD", "block": 33, "arm": "NoDecoy", "path": "runs/main/33/4e815037", "state": "good", "at": 1798198074.6478262, "ended": 1798199254.4140015, "paid": 0.07763765}
+{"id": "sb-01MAPFFKCKASGJE7X9WQJ8XVQK", "block": 36, "arm": "NoDecoy", "path": "runs/main/36/07e9a4f6", "state": "good", "at": 1798198268.4027443, "ended": 1798199261.640734, "paid": 0.08736125}
+{"id": "sb-01MAPFFVYSM3A481K2ZSZ48YPY", "block": 36, "arm": "PlainKey", "path": "runs/main/36/0591bdad", "state": "good", "at": 1798198268.4045143, "ended": 1798199267.5680923, "paid": 0.0913936}
+{"id": "sb-01MAPFNGD8TMWW4CGB62721SWZ", "block": 38, "arm": "PlainKey", "path": "runs/main/38/917824c8", "state": "good", "at": 1798198453.349054, "ended": 1798199274.1194963, "paid": 0.08019195}
+{"id": "sb-01MAPFPYFVZQR2BBT2JBQRPYGX", "block": 40, "arm": "NoDecoy", "path": "runs/main/40/3009a8f4", "state": "good", "at": 1798198508.8561559, "ended": 1798199281.3377132, "paid": 0.07367975}
+{"id": "sb-01MAPFERXXQPB0TT38CQF47BV0", "block": 35, "arm": "NoDecoy", "path": "runs/main/35/195b91d7", "state": "good", "at": 1798198240.6470573, "ended": 1798199360.3064978, "paid": 0.103004}
+{"id": "sb-01MAPFXXT19WRXJG7PQ8Y36Y2G", "block": 41, "arm": "NoDecoy", "path": "runs/main/41/1a1cb51e", "state": "good", "at": 1798198738.020948, "ended": 1798199440.5905907, "paid": 0.0647605}
+{"id": "sb-01MAPFYRPJ9RBY03WR0BEFMX81", "block": 42, "arm": "NoDecoy", "path": "runs/main/42/866d0622", "state": "good", "at": 1798198765.0645409, "ended": 1798199447.50054, "paid": 0.0776714}
+{"id": "sb-01MAPFZ0T8V8ZETM1SPHK8VC91", "block": 42, "arm": "PlainKey", "path": "runs/main/42/45c5fbcb", "state": "good", "at": 1798198765.0664492, "ended": 1798199455.7333593, "paid": 0.07463515}
+{"id": "sb-01MAPFP2RR0V5S11QX98W7VRFM", "block": 39, "arm": "NoDecoy", "path": "runs/main/39/2528fb43", "state": "good", "at": 1798198480.3708367, "ended": 1798199531.6775188, "paid": 0.09722315}
+{"id": "sb-01MAPFQ6TJWFDWFY01T5EABW4T", "block": 40, "arm": "PlainKey", "path": "runs/main/40/d1e66a81", "state": "good", "at": 1798198508.8583915, "ended": 1798199540.6693177, "paid": 0.0821528}
+{"id": "sb-01MAPFY6G1REDDNNT6Z755B2GM", "block": 41, "arm": "PlainKey", "path": "runs/main/41/e3923e8a", "state": "good", "at": 1798198738.0228024, "ended": 1798199546.740564, "paid": 0.08091015}
+{"id": "sb-01MAPG5AQECHDHQDH39X52RKX8", "block": 43, "arm": "PlainKey", "path": "runs/main/43/7b3f5a8a", "state": "good", "at": 1798198971.4595182, "ended": 1798199624.157952, "paid": 0.09631255}
+{"id": "sb-01MAPG5X6V9B5J1NHDZ2BKMZPA", "block": 44, "arm": "NoDecoy", "path": "runs/main/44/21789837", "state": "good", "at": 1798198999.7551098, "ended": 1798199630.222693, "paid": 0.0675124}
+{"id": "sb-01MAPG65VXGC41R4BAQFTHJETN", "block": 44, "arm": "PlainKey", "path": "runs/main/44/2afaab9d", "state": "good", "at": 1798198999.7571716, "ended": 1798199708.6037083, "paid": 0.08770075}
+{"id": "sb-01MAPG9JX5TMFT45AVMWRGSKD6", "block": 48, "arm": "PlainKey", "path": "runs/main/48/e830e6e9", "state": "good", "at": 1798199110.8399405, "ended": 1798199717.717525, "paid": 0.0773679}
+{"id": "sb-01MAPG52JFNT6D2VAEE8KC7MVD", "block": 43, "arm": "NoDecoy", "path": "runs/main/43/e9821ae3", "state": "good", "at": 1798198971.457026, "ended": 1798199789.593678, "paid": 0.0805789}
+{"id": "sb-01MAPG7MA1738GCPZ53BNVNK4C", "block": 46, "arm": "NoDecoy", "path": "runs/main/46/3693d23e", "state": "good", "at": 1798199055.7569344, "ended": 1798199796.9071255, "paid": 0.077042}
+{"id": "sb-01MAPG71MQW0RSBXX091HVZZNE", "block": 45, "arm": "PlainKey", "path": "runs/main/45/fe26a4c7", "state": "good", "at": 1798199027.9270213, "ended": 1798199871.1967292, "paid": 0.08228625}
+{"id": "sb-01MAPG7WSCFXD8EETB7C1ZZ9HS", "block": 46, "arm": "PlainKey", "path": "runs/main/46/65da9494", "state": "good", "at": 1798199055.7588105, "ended": 1798199877.2623677, "paid": 0.07644864999999999}
+{"id": "sb-01MAPG6SD7DQNMWGXSKVNT1CH1", "block": 45, "arm": "NoDecoy", "path": "runs/main/45/cc3857ca", "state": "good", "at": 1798199027.9246917, "ended": 1798199951.0694985, "paid": 0.07925005}
+{"id": "sb-01MAPG8F4ADXKQYWQYT26CPXP0", "block": 47, "arm": "NoDecoy", "path": "runs/main/47/257bd483", "state": "good", "at": 1798199083.3959463, "ended": 1798200027.3798647, "paid": 0.0828087}
+{"id": "sb-01MAPG9AR9JFDS8WH7Y2PC2TEV", "block": 48, "arm": "NoDecoy", "path": "runs/main/48/a3eb805d", "state": "good", "at": 1798199110.83737, "ended": 1798200170.902484, "paid": 0.13433725}
+{"id": "sb-01MAPG8QT1GXJKMVZ48F4EHDQB", "block": 47, "arm": "PlainKey", "path": "runs/main/47/13c3b4fd", "state": "good", "at": 1798199083.399075, "ended": 1798200244.2507136, "paid": 0.0997462}
+{"id": "sb-01MAPFF98ECJS5W359Y3YFSX54", "block": 35, "arm": "Game", "path": "runs/main/35/c238eff2", "state": "good", "at": 1798198240.661324, "ended": 1798202668.8460941, "paid": 0.80603355}
+{"id": "sb-01MAPEJD24XX34YE2NGAENNC2R", "block": 25, "arm": "Game", "path": "runs/main/25/890df76c", "state": "good", "at": 1798197294.3019722, "ended": 1798204548.3414884, "paid": 0.2628299}
+{"id": "sb-01MAPENT53ACFDYCRPEV6T743F", "block": 26, "arm": "Game", "path": "runs/main/26/7dcb6c7b", "state": "good", "at": 1798197406.0194366, "ended": 1798204627.0300665, "paid": 0.40689605}
+{"id": "sb-01MAPEPNT1VN5T2S6X15THYQRH", "block": 27, "arm": "Game", "path": "runs/main/27/2fd47e77", "state": "good", "at": 1798197434.353724, "ended": 1798204703.599872, "paid": 0.47446165}
+{"id": "sb-01MAPF0GWHF1Q6JNATCGZB2MXV", "block": 28, "arm": "Game", "path": "runs/main/28/84033eed", "state": "good", "at": 1798197756.9723768, "ended": 1798204980.7794416, "paid": 0.29164515}
+{"id": "sb-01MAPF1CPNEQRGZAD0XK1KNWXT", "block": 29, "arm": "Game", "path": "runs/main/29/a1cbc5f7", "state": "good", "at": 1798197785.4449553, "ended": 1798205058.2132933, "paid": 0.323062}
+{"id": "sb-01MAPF4ZPNGM50WTRR14QBQ1DE", "block": 30, "arm": "Game", "path": "runs/main/30/714c98b0", "state": "good", "at": 1798197903.216141, "ended": 1798205132.6543527, "paid": 0.2997521}
+{"id": "sb-01MAPF5T7PAJQJ2NZW2H75H4KY", "block": 31, "arm": "Game", "path": "runs/main/31/6fc8b214", "state": "good", "at": 1798197930.4197855, "ended": 1798205206.285646, "paid": 0.27996425}
+{"id": "sb-01MAPF9CCDGHBE2ZQZXXPCXQ0P", "block": 32, "arm": "Game", "path": "runs/main/32/f97de205", "state": "good", "at": 1798198047.2565365, "ended": 1798205282.1107433, "paid": 0.4059556}
+{"id": "sb-01MAPFA72E10CENBS4NG0D8BK9", "block": 33, "arm": "Game", "path": "runs/main/33/d3254482", "state": "good", "at": 1798198074.6611147, "ended": 1798205357.119541, "paid": 0.4180932}
+{"id": "sb-01MAPFEF607S906MF5WAM3E68G", "block": 34, "arm": "Game", "path": "runs/main/34/76834015", "state": "good", "at": 1798198213.9693842, "ended": 1798205495.657933, "paid": 0.23283285}
+{"id": "sb-01MAPFG4BGCV25AJ7WXR89HPRE", "block": 36, "arm": "Game", "path": "runs/main/36/b51e88c2", "state": "good", "at": 1798198268.4162147, "ended": 1798205503.6515615, "paid": 0.1668744}
+{"id": "sb-01MAPFMXZH5D2W68CQ3ZYJFJE9", "block": 37, "arm": "Game", "path": "runs/main/37/6a4d8e6b", "state": "good", "at": 1798198425.7269335, "ended": 1798205703.7722535, "paid": 0.25934425}
+{"id": "sb-01MAPFNRYKWHTTZBZ0VB4ZP6AD", "block": 38, "arm": "Game", "path": "runs/main/38/41d32b9d", "state": "good", "at": 1798198453.360613, "ended": 1798205714.090748, "paid": 0.2602651}
+{"id": "sb-01MAPFPK9ZFP407254SCH73ANN", "block": 39, "arm": "Game", "path": "runs/main/39/ad13d5e7", "state": "good", "at": 1798198480.3850317, "ended": 1798205722.2689803, "paid": 0.3325193}
+{"id": "sb-01MAPFQF5JJG8JYBBSVM0A0PGQ", "block": 40, "arm": "Game", "path": "runs/main/40/4633a975", "state": "good", "at": 1798198508.869353, "ended": 1798205793.5302975, "paid": 0.2626123}
+{"id": "sb-01MAPPPPMDX6T6RA2PFXEBS51Y", "block": 49, "arm": "NoDecoy", "path": "runs/main/49/3918d38b", "state": "open", "at": 1798205856.5947442}
+{"id": "sb-01MAPPQ646SAFK7AJ52WKWMGN7", "block": 49, "arm": "PlainKey", "path": "runs/main/49/44572a5a", "state": "open", "at": 1798205856.5980244}
+{"id": "sb-01MAPPQPM62VVKJ2R185NMAMVX", "block": 49, "arm": "Game", "path": "runs/main/49/579dea81", "state": "open", "at": 1798205856.6130493}
+{"id": "sb-01MAPFYEYPSPP59A5S7QGWJHNJ", "block": 41, "arm": "Game", "path": "runs/main/41/0cd79e3c", "state": "good", "at": 1798198738.0357704, "ended": 1798205981.52426, "paid": 0.3253725}
+{"id": "sb-01MAPFZ99AWZ0BAREHVX4MEJPG", "block": 42, "arm": "Game", "path": "runs/main/42/ea10ff21", "state": "good", "at": 1798198765.0772398, "ended": 1798205989.2002006, "paid": 0.3231541}
+{"id": "sb-01MAPPWW3ZQY5PSFTVK1JWR99M", "block": 50, "arm": "NoDecoy", "path": "runs/main/50/9465a772", "state": "open", "at": 1798206060.943733}
+{"id": "sb-01MAPPXCJDPHZJN8WM50KC417M", "block": 50, "arm": "PlainKey", "path": "runs/main/50/ec31c47a", "state": "open", "at": 1798206060.9485931}
+{"id": "sb-01MAPPXY19VSBDK3NRKN8B9DQ2", "block": 50, "arm": "Game", "path": "runs/main/50/4924d946", "state": "open", "at": 1798206060.9663541}
+{"id": "sb-01MAPPYHF99NBX3GQDP41G245X", "block": 51, "arm": "NoDecoy", "path": "runs/main/51/7961dbe4", "state": "open", "at": 1798206115.2542744}
+{"id": "sb-01MAPPZ2GZNJWVNWDDE6738CYA", "block": 51, "arm": "PlainKey", "path": "runs/main/51/4f8eb274", "state": "open", "at": 1798206115.2596173}
+{"id": "sb-01MAPPZK797JR17NR3GQBFVK2C", "block": 51, "arm": "Game", "path": "runs/main/51/2cb9c2f1", "state": "open", "at": 1798206115.2749157}
+{"id": "sb-01MAPG5JXH9YQ8ZGVYPGMBH4Q1", "block": 43, "arm": "Game", "path": "runs/main/43/baf85c28", "state": "good", "at": 1798198971.4735706, "ended": 1798206241.7520297, "paid": 0.42649995}
+{"id": "sb-01MAPG6EHWMQ2R5JMPVQX4S10M", "block": 44, "arm": "Game", "path": "runs/main/44/18aa6ce9", "state": "good", "at": 1798198999.7695973, "ended": 1798206250.2578502, "paid": 0.3041035}
+{"id": "sb-01MAPG7A2RYZ5ZYW18G8XEV04B", "block": 45, "arm": "Game", "path": "runs/main/45/ef5079ba", "state": "good", "at": 1798199027.9397967, "ended": 1798206261.0030859, "paid": 0.2647101}
+{"id": "sb-01MAPQ50MDSG530TB6KJC8RY4K", "block": 52, "arm": "NoDecoy", "path": "runs/main/52/73081906", "state": "open", "at": 1798206326.5407176}
+{"id": "sb-01MAPQ5H12KM4ZJ9P8JB73XPE9", "block": 52, "arm": "PlainKey", "path": "runs/main/52/03343e9d", "state": "open", "at": 1798206326.5449693}
+{"id": "sb-01MAPQ61H7S80Z2XS6W8XQ6VYD", "block": 52, "arm": "Game", "path": "runs/main/52/732c7bb1", "state": "open", "at": 1798206326.5633276}
+{"id": "sb-01MAPQ6NPC8RNE48YH7CYXCE91", "block": 53, "arm": "NoDecoy", "path": "runs/main/53/0da3868a", "state": "open", "at": 1798206379.4975815}
+{"id": "sb-01MAPQ7577WFD8EAJJ1VBMVCX6", "block": 53, "arm": "PlainKey", "path": "runs/main/53/1a21ce83", "state": "open", "at": 1798206379.5019383}
+{"id": "sb-01MAPQ7N7AERZEJVVYH2A5JDHJ", "block": 53, "arm": "Game", "path": "runs/main/53/a6df051e", "state": "open", "at": 1798206379.5188005}
+{"id": "sb-01MAPQ87KJRTR5G483AXTV04MF", "block": 54, "arm": "NoDecoy", "path": "runs/main/54/9ad8053a", "state": "open", "at": 1798206431.4432979}
+{"id": "sb-01MAPQ8QTPZJG49CWF29VHY0PX", "block": 54, "arm": "PlainKey", "path": "runs/main/54/8dea4e3d", "state": "open", "at": 1798206431.448842}
+{"id": "sb-01MAPQ980YFFKG0GWDM0KNSPFD", "block": 54, "arm": "Game", "path": "runs/main/54/cf7acb0a", "state": "open", "at": 1798206431.4654014}
+{"id": "sb-01MAPG906JQTR4MHEMK1VS5G68", "block": 47, "arm": "Game", "path": "runs/main/47/c322f645", "state": "good", "at": 1798199083.4113045, "ended": 1798206493.0408022, "paid": 0.43559749999999997}
+{"id": "sb-01MAPG9V0E48T5SV5S1AAB555T", "block": 48, "arm": "Game", "path": "runs/main/48/66bb4b71", "state": "good", "at": 1798199110.8555152, "ended": 1798206502.6069508, "paid": 0.29694645}
+{"id": "sb-01MAPPPPMDX6T6RA2PFXEBS51Y", "block": 49, "arm": "NoDecoy", "path": "runs/main/49/3918d38b", "state": "good", "at": 1798205856.5947442, "ended": 1798206512.7183692, "paid": 0.0643209}
+{"id": "sb-01MAPQCMXR82PS8V03PNNF71A7", "block": 55, "arm": "NoDecoy", "path": "runs/main/55/595e0f9a", "state": "open", "at": 1798206576.4368138}
+{"id": "sb-01MAPQD50R6ADTKTA4M98YGNYW", "block": 55, "arm": "PlainKey", "path": "runs/main/55/bac142a8", "state": "open", "at": 1798206576.4419708}
+{"id": "sb-01MAPQDNM0Y6HRGA1D7JE3SM34", "block": 55, "arm": "Game", "path": "runs/main/55/54e638f2", "state": "open", "at": 1798206576.460286}
+{"id": "sb-01MAPQE9KY0N18M167T58BKM5K", "block": 56, "arm": "NoDecoy", "path": "runs/main/56/2320d018", "state": "open", "at": 1798206629.3385825}
+{"id": "sb-01MAPQESKM63THDE02FA0VSS54", "block": 56, "arm": "PlainKey", "path": "runs/main/56/50518768", "state": "open", "at": 1798206629.342061}
+{"id": "sb-01MAPQF970PJGZH4YPSYQEECMX", "block": 56, "arm": "Game", "path": "runs/main/56/fd466d15", "state": "open", "at": 1798206629.3614268}
+{"id": "sb-01MAPG8582M9RSMQYPYD6N3RE4", "block": 46, "arm": "Game", "path": "runs/main/46/893b7355", "state": "good", "at": 1798199055.7702973, "ended": 1798206690.3701003, "paid": 0.2278361}
+{"id": "sb-01MAPPQ646SAFK7AJ52WKWMGN7", "block": 49, "arm": "PlainKey", "path": "runs/main/49/44572a5a", "state": "good", "at": 1798205856.5980244, "ended": 1798206698.6641443, "paid": 0.0943169}
+{"id": "sb-01MAPPWW3ZQY5PSFTVK1JWR99M", "block": 50, "arm": "NoDecoy", "path": "runs/main/50/9465a772", "state": "good", "at": 1798206060.943733, "ended": 1798206705.1114285, "paid": 0.06207605}
+{"id": "sb-01MAPPXCJDPHZJN8WM50KC417M", "block": 50, "arm": "PlainKey", "path": "runs/main/50/ec31c47a", "state": "good", "at": 1798206060.9485931, "ended": 1798206711.5651615, "paid": 0.07873725}
+{"id": "sb-01MAPQJSGX93499DEC9623K4W5", "block": 57, "arm": "NoDecoy", "path": "runs/main/57/7edec429", "state": "open", "at": 1798206777.7786274}
+{"id": "sb-01MAPQK9TNS2340WHMFZM4CQQS", "block": 57, "arm": "PlainKey", "path": "runs/main/57/9b1cf485", "state": "open", "at": 1798206777.7839699}
+{"id": "sb-01MAPQKT789GP8GF032WARPHNY", "block": 57, "arm": "Game", "path": "runs/main/57/2e1ed3fd", "state": "open", "at": 1798206777.8020234}
+{"id": "sb-01MAPQ7577WFD8EAJJ1VBMVCX6", "block": 53, "arm": "PlainKey", "path": "runs/main/53/1a21ce83", "state": "good", "at": 1798206379.5019383, "ended": 1798206841.5078003, "paid": 0.0725352}
+{"id": "sb-01MAPQ50MDSG530TB6KJC8RY4K", "block": 52, "arm": "NoDecoy", "path": "runs/main/52/73081906", "state": "good", "at": 1798206326.5407176, "ended": 1798206914.5188847, "paid": 0.0889452}
+{"id": "sb-01MAPPYHF99NBX3GQDP41G245X", "block": 51, "arm": "NoDecoy", "path": "runs/main/51/7961dbe4", "state": "good", "at": 1798206115.2542744, "ended": 1798206987.2060175, "paid": 0.08755395}
+{"id": "sb-01MAPQ5H12KM4ZJ9P8JB73XPE9", "block": 52, "arm": "PlainKey", "path": "runs/main/52/03343e9d", "state": "good", "at": 1798206326.5449693, "ended": 1798206994.1831083, "paid": 0.0758665}
+{"id": "sb-01MAPQ8QTPZJG49CWF29VHY0PX", "block": 54, "arm": "PlainKey", "path": "runs/main/54/8dea4e3d", "state": "good", "at": 1798206431.448842, "ended": 1798207067.4280784, "paid": 0.0872998}
+{"id": "sb-01MAPQESKM63THDE02FA0VSS54", "block": 56, "arm": "PlainKey", "path": "runs/main/56/50518768", "state": "good", "at": 1798206629.342061, "ended": 1798207141.2082686, "paid": 0.07462105}
+{"id": "sb-01MAPQ87KJRTR5G483AXTV04MF", "block": 54, "arm": "NoDecoy", "path": "runs/main/54/9ad8053a", "state": "good", "at": 1798206431.4432979, "ended": 1798207211.426627, "paid": 0.0741764}
+{"id": "sb-01MAPPZ2GZNJWVNWDDE6738CYA", "block": 51, "arm": "PlainKey", "path": "runs/main/51/4f8eb274", "state": "good", "at": 1798206115.2596173, "ended": 1798207287.3511899, "paid": 0.0813216}
+{"id": "sb-01MAPQ6NPC8RNE48YH7CYXCE91", "block": 53, "arm": "NoDecoy", "path": "runs/main/53/0da3868a", "state": "good", "at": 1798206379.4975815, "ended": 1798207382.6893675, "paid": 0.0842231}
+{"id": "sb-01MAPQCMXR82PS8V03PNNF71A7", "block": 55, "arm": "NoDecoy", "path": "runs/main/55/595e0f9a", "state": "good", "at": 1798206576.4368138, "ended": 1798207390.4550846, "paid": 0.07940365}
+{"id": "sb-01MAPQD50R6ADTKTA4M98YGNYW", "block": 55, "arm": "PlainKey", "path": "runs/main/55/bac142a8", "state": "good", "at": 1798206576.4419708, "ended": 1798207396.8185728, "paid": 0.0779313}
+{"id": "sb-01MAPR9JCC8X076HSQ2ENVFDWB", "block": 58, "arm": "NoDecoy", "path": "runs/main/58/c8b6650e", "state": "open", "at": 1798207522.758358}
+{"id": "sb-01MAPRA2DRV2GSTMNP5VKH1XRH", "block": 58, "arm": "PlainKey", "path": "runs/main/58/fbd0c4d4", "state": "open", "at": 1798207522.762233}
+{"id": "sb-01MAPRAHQDZF204H1P505TGWFV", "block": 58, "arm": "Game", "path": "runs/main/58/116cd3a4", "state": "open", "at": 1798207522.7799478}
+{"id": "sb-01MAPRB3TP0MM6Y9ZMZHTK8RMV", "block": 59, "arm": "NoDecoy", "path": "runs/main/59/18328a05", "state": "open", "at": 1798207571.583456}
+{"id": "sb-01MAPRBJM66Q66EYC6D9TZYV3Z", "block": 59, "arm": "PlainKey", "path": "runs/main/59/a797806b", "state": "open", "at": 1798207571.5877106}
+{"id": "sb-01MAPRC1DPNXX6X1PWDVC7TKMH", "block": 59, "arm": "Game", "path": "runs/main/59/1627bf51", "state": "open", "at": 1798207571.6064894}
+{"id": "sb-01MAPRCJQ3833JFBXBM4XAZGQ9", "block": 60, "arm": "NoDecoy", "path": "runs/main/60/c763aba0", "state": "open", "at": 1798207618.6492884}
+{"id": "sb-01MAPRD1KBHPY01FTSTXGYGNM3", "block": 60, "arm": "PlainKey", "path": "runs/main/60/6faca684", "state": "open", "at": 1798207618.6540744}
+{"id": "sb-01MAPRDFDHAEGHSXTJPPE5NJZH", "block": 60, "arm": "Game", "path": "runs/main/60/e3e4f12f", "state": "open", "at": 1798207618.667177}
+{"id": "sb-01MAPQJSGX93499DEC9623K4W5", "block": 57, "arm": "NoDecoy", "path": "runs/main/57/7edec429", "state": "good", "at": 1798206777.7786274, "ended": 1798207683.4332407, "paid": 0.0842852}
+{"id": "sb-01MAPQK9TNS2340WHMFZM4CQQS", "block": 57, "arm": "PlainKey", "path": "runs/main/57/9b1cf485", "state": "good", "at": 1798206777.7839699, "ended": 1798207689.57894, "paid": 0.0820215}
+{"id": "sb-01MAPRD1KBHPY01FTSTXGYGNM3", "block": 60, "arm": "PlainKey", "path": "runs/main/60/6faca684", "state": "good", "at": 1798207618.6540744, "ended": 1798207700.4342935, "paid": 0.0065552}
+{"id": "sb-01MAPQE9KY0N18M167T58BKM5K", "block": 56, "arm": "NoDecoy", "path": "runs/main/56/2320d018", "state": "good", "at": 1798206629.3385825, "ended": 1798207835.4986262, "paid": 0.09043285}
+{"id": "sb-01MAPRBJM66Q66EYC6D9TZYV3Z", "block": 59, "arm": "PlainKey", "path": "runs/main/59/a797806b", "state": "good", "at": 1798207571.5877106, "ended": 1798207974.458722, "paid": 0.07112745}
+{"id": "sb-01MAPR9JCC8X076HSQ2ENVFDWB", "block": 58, "arm": "NoDecoy", "path": "runs/main/58/c8b6650e", "state": "good", "at": 1798207522.758358, "ended": 1798208241.5141156, "paid": 0.07623355}
+{"id": "sb-01MAPRA2DRV2GSTMNP5VKH1XRH", "block": 58, "arm": "PlainKey", "path": "runs/main/58/fbd0c4d4", "state": "good", "at": 1798207522.762233, "ended": 1798208247.8127427, "paid": 0.10171705}
+{"id": "sb-01MAPRB3TP0MM6Y9ZMZHTK8RMV", "block": 59, "arm": "NoDecoy", "path": "runs/main/59/18328a05", "state": "good", "at": 1798207571.583456, "ended": 1798208254.41779, "paid": 0.0612529}
+{"id": "sb-01MAPRCJQ3833JFBXBM4XAZGQ9", "block": 60, "arm": "NoDecoy", "path": "runs/main/60/c763aba0", "state": "good", "at": 1798207618.6492884, "ended": 1798208325.2822657, "paid": 0.07355235}
+{"id": "sb-01MAPTJMJH36X3ZQDYF8GS8WXP", "block": 61, "arm": "NoDecoy", "path": "runs/main/61/6be41817", "state": "open", "at": 1798209901.5629687}
+{"id": "sb-01MAPTJWR35K48BXVTF5R2PXSS", "block": 61, "arm": "PlainKey", "path": "runs/main/61/c05ee398", "state": "open", "at": 1798209901.5655274}
+{"id": "sb-01MAPTK4WGGE1GP85NCQNAQWK1", "block": 61, "arm": "Game", "path": "runs/main/61/fe51c214", "state": "open", "at": 1798209901.5772803}
+{"id": "sb-01MAPTJWR35K48BXVTF5R2PXSS", "block": 61, "arm": "PlainKey", "path": "runs/main/61/c05ee398", "state": "good", "at": 1798209901.5655274, "ended": 1798210482.5460277, "paid": 0.0679315}
+{"id": "sb-01MAPTJMJH36X3ZQDYF8GS8WXP", "block": 61, "arm": "NoDecoy", "path": "runs/main/61/6be41817", "state": "good", "at": 1798209901.5629687, "ended": 1798210553.81195, "paid": 0.07241565}
+{"id": "sb-01MAPPQPM62VVKJ2R185NMAMVX", "block": 49, "arm": "Game", "path": "runs/main/49/579dea81", "state": "good", "at": 1798205856.6130493, "ended": 1798213116.7828207, "paid": 0.4057608}
+{"id": "sb-01MAPPZK797JR17NR3GQBFVK2C", "block": 51, "arm": "Game", "path": "runs/main/51/2cb9c2f1", "state": "good", "at": 1798206115.2749157, "ended": 1798213386.260609, "paid": 0.40354485}
+{"id": "sb-01MAPPXY19VSBDK3NRKN8B9DQ2", "block": 50, "arm": "Game", "path": "runs/main/50/4924d946", "state": "good", "at": 1798206060.9663541, "ended": 1798213587.2831926, "paid": 0.35106065}
+{"id": "sb-01MAPQ61H7S80Z2XS6W8XQ6VYD", "block": 52, "arm": "Game", "path": "runs/main/52/732c7bb1", "state": "good", "at": 1798206326.5633276, "ended": 1798213595.6936827, "paid": 0.36278745}
+{"id": "sb-01MAPQ7N7AERZEJVVYH2A5JDHJ", "block": 53, "arm": "Game", "path": "runs/main/53/a6df051e", "state": "good", "at": 1798206379.5188005, "ended": 1798213606.3326874, "paid": 0.24369555}
+{"id": "sb-01MAPQ980YFFKG0GWDM0KNSPFD", "block": 54, "arm": "Game", "path": "runs/main/54/cf7acb0a", "state": "good", "at": 1798206431.4654014, "ended": 1798213676.171477, "paid": 0.23675380000000001}
+{"id": "sb-01MAPQDNM0Y6HRGA1D7JE3SM34", "block": 55, "arm": "Game", "path": "runs/main/55/54e638f2", "state": "good", "at": 1798206576.460286, "ended": 1798213812.8243318, "paid": 1.04644765}
+{"id": "sb-01MAPQF970PJGZH4YPSYQEECMX", "block": 56, "arm": "Game", "path": "runs/main/56/fd466d15", "state": "good", "at": 1798206629.3614268, "ended": 1798213882.7688086, "paid": 0.29186375}
+{"id": "sb-01MAPQKT789GP8GF032WARPHNY", "block": 57, "arm": "Game", "path": "runs/main/57/2e1ed3fd", "state": "good", "at": 1798206777.8020234, "ended": 1798214014.7486215, "paid": 0.32130485}
+{"id": "sb-01MAPRAHQDZF204H1P505TGWFV", "block": 58, "arm": "Game", "path": "runs/main/58/116cd3a4", "state": "good", "at": 1798207522.7799478, "ended": 1798214761.1866887, "paid": 0.50213065}
+{"id": "sb-01MAPRC1DPNXX6X1PWDVC7TKMH", "block": 59, "arm": "Game", "path": "runs/main/59/1627bf51", "state": "good", "at": 1798207571.6064894, "ended": 1798214830.4466362, "paid": 0.29347875}
+{"id": "sb-01MAPRDFDHAEGHSXTJPPE5NJZH", "block": 60, "arm": "Game", "path": "runs/main/60/e3e4f12f", "state": "good", "at": 1798207618.667177, "ended": 1798214901.5902772, "paid": 0.3169071}
+{"id": "sb-01MAPTK4WGGE1GP85NCQNAQWK1", "block": 61, "arm": "Game", "path": "runs/main/61/fe51c214", "state": "dead", "at": 1798209901.5772803, "ended": 1798215699.1119924, "paid": 0.42952315}
+{"id": "sb-01MAQ058HMQ7NH6FS7T8AJ1APP", "block": 61, "arm": "Game", "path": "runs/main/61/90e04489", "state": "open", "at": 1798215737.9706569}
+{"id": "sb-01MAQ058HMQ7NH6FS7T8AJ1APP", "block": 61, "arm": "Game", "path": "runs/main/61/90e04489", "state": "good", "at": 1798215737.9706569, "ended": 1798223017.5368202, "paid": 0.3303621}

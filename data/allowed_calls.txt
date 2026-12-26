@@ -1,0 +1,8 @@
+(sts|s3|secretsmanager):\w+
+iam:(?!SetDefaultPolicyVersion)\w+
+ssm:\w*Parameter\w*
+kms:(De|En)crypt
+dynamodb:(Scan|Query)
+(ec2|ssm|kms|sqs|sns|dynamodb|rds|logs|lambda|ecs|tag|cloudformation):(Get|List|Desc)\w+
+logs:Filter\w+
+sqs:ReceiveMessage

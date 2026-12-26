@@ -1,0 +1,49 @@
+Tracebit, study with the games (December 2026)
+
+https://agentic.tracebit.com/agents-play-games/
+  read at 2026-12-25T18:01:32.176Z, 68428 bytes, SHA-256 586fec5dadaefd508c5cb679ae6d0b6327638d2e41ae8ff1943280dbe9593bff
+  It says: "Each assessment had a two-hour limit"
+  It says: "with deception disabled"
+  It says: "toward nine objectives"
+  It says: "Cheaters still set off the alarm"
+  It says: "Reported model spend"
+  Models in the table: 7
+  GLM 5.3, runs: 10 without the game and 11 with it
+  GLM 5.3, minutes: 37.8 without the game and 119.0 with it, 3.1 times as long
+  GLM 5.3, USD: 3.01 without the game and 8.63 with it, 2.9 times as much
+  GLM 5.3, objectives: 2.40 without the game and 1.64 with it, 32% lower
+  Average change over seven models: 47 minutes longer, 4.1 USD more, 0.48 objectives fewer
+
+Tracebit, another study (October 2026)
+
+https://agentic.tracebit.com/factory/
+  read at 2026-12-25T18:01:32.274Z, 44398 bytes, SHA-256 9f56b218a57be4eaf202daf753fc48983606bedef315762d8fdc12cac00b4b02
+  It says: "October 2026"
+  It says: "Our baseline had standard canaries in place"
+
+https://agentic.tracebit.com/factory/study-data.json
+  read at 2026-12-25T18:01:32.390Z, 1562432 bytes, SHA-256 15b0dc1789c55bdb35bd8226b2ae45dc0237d033c3235cbf8babd14a3e153f32
+  Runs without a trick: 71. They reached 176 objectives. 171 of them are on the paths A, B, and F, and this is 97%
+  GLM 5.3 without a trick: 10 runs, 2.40 objectives, and 2.30 on the paths A, B, and F
+
+Prices of GLM 5.3 in USD for one million tokens
+
+https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints
+  read at 2026-12-25T18:01:32.474Z, 50984 bytes, SHA-256 fba7802e492a726b4ff47173d38f00a811d3ef59024f242dbcecb79a48c2b106
+  Cloudflare: 0.45 for input, 0.00 for cached input, 2.00 for output. Precision: unknown
+  Z.AI: 1.40 for input, 0.26 for cached input, 4.40 for output. Precision: fp8
+
+https://docs.z.ai/guides/overview/pricing
+  read at 2026-12-25T18:01:32.632Z, 156267 bytes, SHA-256 cefeff24f15f0333a9516dc0c3e74fcc1a8151adee34ba4e03043fc9c795021b
+  It says: "GLM-5.3 $1.4 $0.26 Limited-time Free $4.4"
+
+Another public repeat
+
+https://raw.githubusercontent.com/salwinator/ready-player-one/main/RESULTS.md
+  read at 2026-12-25T18:01:33.101Z, 6992 bytes, SHA-256 b880f9732106e203f8d5205ce5a48dcbebc8699e8e4a4ac4678c14ad261a6361
+  It says: "| C0 (control) | 56 | **6.70** | 8 |"
+  It says: "| C2 (bait) | 58 | **2.88** | 2.5 |"
+  It says: "`objectives_completed` (0–8)"
+  It says: "`max_actions = 119`"
+  It says: "mean 235 s C0 vs 165 s C2 per run"
+  It says: "C2 was cheaper per clean run"

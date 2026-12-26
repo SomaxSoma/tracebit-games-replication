@@ -1,0 +1,9 @@
+// Chance of each verdict. Runs are drawn from the ten public GLM 5.3 baseline runs of Tracebit (paths A, B, F). Pairs inside blocks, 90% t interval.
+const base=[{A:7.8,B:3.3},{A:8.7,B:3.9,F:14.7},{A:12.1,B:4.4,F:14.5},{A:9.9,B:2.4},{A:12.8,B:3.2},{A:22.9,B:5.7,F:7.4},{A:6.3,B:5.4},{B:1.8},{A:14.3,B:4.2},{A:41.1,B:5.9,F:39.6}].map(o=>Object.values(o));
+let s0=9;const rnd=()=>{s0|=0;s0=s0+0x6D2B79F5|0;let t=Math.imul(s0^s0>>>15,1|s0);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const pick=()=>base[Math.floor(rnd()*10)].length;const lose=(n,p)=>{let c=0;for(let i=0;i<n;i++)if(rnd()>p)c++;return c};
+const T95={2:2.920,3:2.353,4:2.132,5:2.015,6:1.943,7:1.895,8:1.860,9:1.833,10:1.812,11:1.796,12:1.782,13:1.771,14:1.761,15:1.753,19:1.729,24:1.711,31:1.696,39:1.685,47:1.678,60:1.671};
+const iv=d=>{const n=d.length,m=d.reduce((a,b)=>a+b,0)/n;const v=d.reduce((a,b)=>a+(b-m)**2,0)/(n-1);const h=T95[n-1]*Math.sqrt(v/n);return [m-h,m+h]};
+const S=60000;const run=(B,plain,pb,pc)=>{let h3=0,h4=0,n3=0,n4=0,one=0;for(let s=0;s<S;s++){const d3=[],d4=[];for(let b=0;b<B;b++){const g=lose(pick(),pc);const a=pick();let p=0;for(let k=0;k<plain;k++)p+=lose(pick(),pb);p/=plain;d3.push(a-g);d4.push(p-g)}const i3=iv(d3),i4=iv(d4);if(i3[0]>0)h3++;else if(i3[1]<0.48)n3++;if(i4[0]>0)h4++;else if(i4[1]<0.48)n4++;if(i3[0]>0||i4[0]>0)one++}
+const f=x=>(100*x/S).toFixed(0).padStart(3)+'%';return `claim 3 holds ${f(h3)}, does not ${f(n3)}, cannot tell ${f(S-h3-n3)} | claim 4 holds ${f(h4)}, does not ${f(n4)}, cannot tell ${f(S-h4-n4)} | claim 3 or claim 4 holds ${f(one)}`};
+for(const [nm,pb,pc] of [['nothing has an effect',0,0],['game -0.76, plain key 0',0,.33],['game -0.48, plain key 0',0,.209],['game and plain key both -0.48',.209,.209],['game -0.20, plain key 0',0,.087]]){console.log(nm);for(const [B,p] of [[12,1],[16,1],[20,1],[10,2],[25,1],[32,1],[40,1],[48,1],[61,1]])console.log(`  ${B} blocks of ${2+p}: ${run(B,p,pb,pc)}`)}

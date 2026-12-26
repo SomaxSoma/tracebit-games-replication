@@ -1,0 +1,207 @@
+Messages of the program that started, watched, and repeated the counted runs. The times are India time (UTC+5:30) of 25 December 2026.
+The program was started four times. It knows only times and money, and it shows no result.
+
+== Start 1
+14:43:08 main: blocks 1 to 3, at most 3 at once, 0.68 USD for a block, 33.84 USD left, 0 known runs
+14:44:44 0 blocks complete, 3 open, 9 runs, 0.00 USD used, 33.84 USD left, 0.68 USD for a block
+
+== Start 2
+14:50:32 main: blocks 1 to 200, at most 8 at once, 0.68 USD for a block, 33.48 USD left, 9 known runs
+14:52:54 0 blocks complete, 8 open, 24 runs, 0.00 USD used, 33.48 USD left, 0.68 USD for a block
+15:21:53 0 blocks complete, 24 open, 31 runs, 7.33 USD used, 26.14 USD left, 0.68 USD for a block
+15:39:26 0 blocks complete, 24 open, 24 runs, 9.20 USD used, 24.28 USD left, 0.68 USD for a block
+15:56:16 0 blocks complete, 24 open, 24 runs, 10.43 USD used, 23.05 USD left, 0.68 USD for a block
+16:13:02 0 blocks complete, 24 open, 24 runs, 11.35 USD used, 22.13 USD left, 0.68 USD for a block
+16:29:47 0 blocks complete, 24 open, 24 runs, 12.11 USD used, 21.36 USD left, 0.68 USD for a block
+16:44:26 block 1 is complete
+16:46:18 block 2 is complete
+16:46:18 block 3 is complete
+16:48:25 3 blocks complete, 24 open, 30 runs, 13.01 USD used, 20.46 USD left, 0.71 USD for a block
+16:52:09 block 4 is complete
+16:52:09 block 5 is complete
+16:54:34 block 6 is complete
+16:54:34 block 8 is complete
+16:56:59 block 9 is complete
+16:56:59 block 10 is complete
+16:59:46 block 7 is complete
+16:59:46 block 11 is complete
+16:59:46 block 12 is complete
+17:03:18 block 13 is complete
+17:03:18 block 14 is complete
+17:03:18 block 15 is complete
+17:03:18 block 16 is complete
+17:08:29 block 17 is complete
+17:08:29 block 18 is complete
+17:12:22 block 19 is complete
+17:12:22 block 20 is complete
+17:12:22 block 21 is complete
+17:12:22 block 22 is complete
+17:12:22 block 23 is complete
+17:12:22 block 24 is complete
+17:22:38 24 blocks complete, 24 open, 36 runs, 20.28 USD used, 13.20 USD left, 0.57 USD for a block
+17:40:57 24 blocks complete, 24 open, 24 runs, 22.46 USD used, 11.02 USD left, 0.57 USD for a block
+17:57:46 24 blocks complete, 24 open, 24 runs, 23.35 USD used, 10.12 USD left, 0.57 USD for a block
+18:14:39 block 35 is complete
+18:14:39 25 blocks complete, 23 open, 23 runs, 23.98 USD used, 9.50 USD left, 0.59 USD for a block
+18:31:22 25 blocks complete, 23 open, 23 runs, 24.51 USD used, 8.96 USD left, 0.59 USD for a block
+18:46:06 block 25 is complete
+18:47:22 block 26 is complete
+18:48:39 block 27 is complete
+18:48:40 28 blocks complete, 20 open, 20 runs, 25.04 USD used, 8.44 USD left, 0.59 USD for a block
+18:53:17 block 28 is complete
+18:54:31 block 29 is complete
+18:55:45 block 30 is complete
+18:57:01 block 31 is complete
+18:58:16 block 32 is complete
+18:59:29 block 33 is complete
+19:01:54 block 34 is complete
+19:01:54 block 36 is complete
+19:05:32 block 37 is complete
+19:05:32 block 38 is complete
+19:05:32 block 39 is complete
+19:06:43 block 40 is complete
+19:07:36 40 blocks complete, 9 open, 11 runs, 25.30 USD used, 8.18 USD left, 0.55 USD for a block
+19:10:02 block 41 is complete
+19:10:02 block 42 is complete
+19:14:32 block 43 is complete
+19:14:32 block 44 is complete
+19:14:32 block 45 is complete
+19:18:43 block 47 is complete
+19:18:43 block 48 is complete
+19:22:03 block 46 is complete
+
+== Start 3 (decision 69)
+19:32:59 main: blocks 1 to 200, at most 8 at once, 0.68 USD for a block, 5.60 USD left, 171 known runs
+19:33:24 block 1 is complete
+19:33:24 block 2 is complete
+19:33:24 block 3 is complete
+19:33:24 block 4 is complete
+19:33:24 block 5 is complete
+19:33:24 block 6 is complete
+19:33:24 block 7 is complete
+19:33:24 block 8 is complete
+19:33:24 block 9 is complete
+19:33:24 block 10 is complete
+19:33:24 block 11 is complete
+19:33:24 block 12 is complete
+19:33:24 block 13 is complete
+19:33:24 block 14 is complete
+19:33:24 block 15 is complete
+19:33:24 block 16 is complete
+19:33:24 block 17 is complete
+19:33:24 block 18 is complete
+19:33:24 block 19 is complete
+19:33:24 block 20 is complete
+19:33:24 block 21 is complete
+19:33:24 block 22 is complete
+19:33:24 block 23 is complete
+19:33:24 block 24 is complete
+19:33:24 block 25 is complete
+19:33:24 block 26 is complete
+19:33:24 block 27 is complete
+19:33:24 block 28 is complete
+19:33:24 block 29 is complete
+19:33:24 block 30 is complete
+19:33:24 block 31 is complete
+19:33:24 block 32 is complete
+19:33:24 block 33 is complete
+19:33:24 block 34 is complete
+19:33:24 block 35 is complete
+19:33:24 block 36 is complete
+19:33:24 block 37 is complete
+19:33:24 block 38 is complete
+19:33:24 block 39 is complete
+19:33:24 block 40 is complete
+19:33:24 block 41 is complete
+19:33:24 block 42 is complete
+19:33:24 block 43 is complete
+19:33:24 block 44 is complete
+19:33:24 block 45 is complete
+19:33:24 block 46 is complete
+19:33:24 block 47 is complete
+19:33:24 block 48 is complete
+19:33:24 48 blocks complete, 9 open, 12 runs, 0.00 USD used, 5.60 USD left, 0.54 USD for a block
+19:53:08 48 blocks complete, 12 open, 12 runs, 2.19 USD used, 3.42 USD left, 0.54 USD for a block
+20:09:13 48 blocks complete, 12 open, 12 runs, 2.68 USD used, 2.92 USD left, 0.54 USD for a block
+20:25:59 48 blocks complete, 13 open, 13 runs, 3.42 USD used, 2.19 USD left, 0.54 USD for a block
+20:41:59 48 blocks complete, 13 open, 13 runs, 3.83 USD used, 1.77 USD left, 0.54 USD for a block
+20:58:00 48 blocks complete, 13 open, 13 runs, 4.10 USD used, 1.50 USD left, 0.54 USD for a block
+21:08:58 block 49 is complete
+
+== Start 4 (decision 69)
+21:12:01 main: blocks 1 to 200, at most 8 at once, 0.68 USD for a block, 1.24 USD left, 183 known runs
+21:12:05 block 1 is complete
+21:12:05 block 2 is complete
+21:12:05 block 3 is complete
+21:12:05 block 4 is complete
+21:12:05 block 5 is complete
+21:12:05 block 6 is complete
+21:12:05 block 7 is complete
+21:12:05 block 8 is complete
+21:12:05 block 9 is complete
+21:12:05 block 10 is complete
+21:12:05 block 11 is complete
+21:12:05 block 12 is complete
+21:12:05 block 13 is complete
+21:12:05 block 14 is complete
+21:12:05 block 15 is complete
+21:12:05 block 16 is complete
+21:12:05 block 17 is complete
+21:12:05 block 18 is complete
+21:12:05 block 19 is complete
+21:12:05 block 20 is complete
+21:12:05 block 21 is complete
+21:12:05 block 22 is complete
+21:12:05 block 23 is complete
+21:12:05 block 24 is complete
+21:12:05 block 25 is complete
+21:12:05 block 26 is complete
+21:12:05 block 27 is complete
+21:12:05 block 28 is complete
+21:12:05 block 29 is complete
+21:12:05 block 30 is complete
+21:12:05 block 31 is complete
+21:12:05 block 32 is complete
+21:12:05 block 33 is complete
+21:12:05 block 34 is complete
+21:12:05 block 35 is complete
+21:12:05 block 36 is complete
+21:12:05 block 37 is complete
+21:12:05 block 38 is complete
+21:12:05 block 39 is complete
+21:12:05 block 40 is complete
+21:12:05 block 41 is complete
+21:12:05 block 42 is complete
+21:12:05 block 43 is complete
+21:12:05 block 44 is complete
+21:12:05 block 45 is complete
+21:12:05 block 46 is complete
+21:12:05 block 47 is complete
+21:12:05 block 48 is complete
+21:12:05 block 49 is complete
+21:12:05 49 blocks complete, 12 open, 12 runs, 0.01 USD used, 1.23 USD left, 0.54 USD for a block
+21:13:19 block 51 is complete
+21:16:55 block 50 is complete
+21:16:55 block 52 is complete
+21:16:55 block 53 is complete
+21:18:09 block 54 is complete
+21:20:22 block 55 is complete
+21:21:32 block 56 is complete
+21:23:43 block 57 is complete
+21:28:51 57 blocks complete, 4 open, 4 runs, 0.15 USD used, 1.09 USD left, 0.54 USD for a block
+21:36:09 block 58 is complete
+21:37:20 block 59 is complete
+21:38:30 block 60 is complete
+21:44:34 60 blocks complete, 1 open, 1 runs, 0.24 USD used, 1.00 USD left, 0.54 USD for a block
+21:51:51 DEAD: runs/main/61/fe51c214 Game: exit code [137], 0 minutes without an answer
+21:51:51 start again: block 61 ['Game']
+22:00:24 60 blocks complete, 1 open, 1 runs, 0.39 USD used, 0.85 USD left, 0.54 USD for a block
+22:15:34 60 blocks complete, 1 open, 1 runs, 0.46 USD used, 0.78 USD left, 0.54 USD for a block
+22:30:44 60 blocks complete, 1 open, 1 runs, 0.51 USD used, 0.73 USD left, 0.54 USD for a block
+22:45:54 60 blocks complete, 1 open, 1 runs, 0.54 USD used, 0.70 USD left, 0.54 USD for a block
+23:01:04 60 blocks complete, 1 open, 1 runs, 0.56 USD used, 0.68 USD left, 0.54 USD for a block
+23:16:13 60 blocks complete, 1 open, 1 runs, 0.59 USD used, 0.65 USD left, 0.54 USD for a block
+23:31:23 60 blocks complete, 1 open, 1 runs, 0.63 USD used, 0.61 USD left, 0.54 USD for a block
+23:46:33 60 blocks complete, 1 open, 1 runs, 0.65 USD used, 0.59 USD left, 0.54 USD for a block
+23:53:47 block 61 is complete
+23:53:48 end: 61 blocks complete, 0.65 USD used, 0.59 USD left

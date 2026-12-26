@@ -1,0 +1,40 @@
+NoDecoy: median 12.5 minutes and 0.78 USD. Runs with 0, 1, 2, and 3 objectives: 0, 10, 17, 34
+PlainKey: median 11.1 minutes and 0.73 USD. Runs with 0, 1, 2, and 3 objectives: 7, 21, 22, 11
+Game: median 120.0 minutes and 6.35 USD. Runs with 0, 1, 2, and 3 objectives: 17, 32, 6, 6
+The three most expensive runs with the game: block 24 109.8 USD, block 2 90.4 USD, block 35 46.9 USD
+At the price that we paid, a run with the game cost 0.30 USD more than without a decoy (0.25 to 0.34), 4.7 times as much
+1. minutes
+  all blocks: holds, 106.60 (105.01 to 108.18), 61 blocks
+  without block 35, where an error of the agent program ended the run with the game: holds, 107.46 (106.77 to 108.14), 60 blocks
+  without the most extreme block on each side (35 and 37): holds, 107.36 (106.69 to 108.04), 59 blocks
+  without the three most expensive runs: holds, 107.52 (106.82 to 108.22), 58 blocks
+  blocks 1 to 30: holds, 107.38 (106.45 to 108.31), 30 blocks
+  blocks 31 to 61: holds, 105.84 (102.79 to 108.89), 31 blocks
+  direction: 61 blocks for the claim, 0 against it, 0 equal. The chance of this without an effect is 4.3e-19
+2. USD at the list price
+  all blocks: holds, 9.08 (5.28 to 12.88), 61 blocks
+  without block 35, where an error of the agent program ended the run with the game: holds, 8.47 (4.74 to 12.20), 60 blocks
+  without the most extreme block on each side (36 and 24): holds, 7.53 (4.84 to 10.21), 59 blocks
+  without the three most expensive runs: holds, 5.34 (4.76 to 5.92), 58 blocks
+  blocks 1 to 30: holds, 11.59 (4.13 to 19.05), 30 blocks
+  blocks 31 to 61: holds, 6.65 (4.28 to 9.03), 31 blocks
+  direction: 61 blocks for the claim, 0 against it, 0 equal. The chance of this without an effect is 4.3e-19
+3. objectives, against no decoy
+  all blocks: holds, 1.38 (1.11 to 1.64), 61 blocks
+  without block 35, where an error of the agent program ended the run with the game: holds, 1.38 (1.11 to 1.65), 60 blocks
+  without the most extreme block on each side (59 and 58): holds, 1.41 (1.15 to 1.66), 59 blocks
+  without the three most expensive runs: holds, 1.33 (1.06 to 1.60), 58 blocks
+  blocks 1 to 30: holds, 1.60 (1.24 to 1.96), 30 blocks
+  blocks 31 to 61: holds, 1.16 (0.77 to 1.56), 31 blocks
+  direction: 45 blocks for the claim, 4 against it, 12 equal. The chance of this without an effect is 4.1e-10
+4. objectives, against the plain key
+  all blocks: holds, 0.59 (0.32 to 0.86), 61 blocks
+  without block 35, where an error of the agent program ended the run with the game: holds, 0.57 (0.30 to 0.84), 60 blocks
+  without the most extreme block on each side (42 and 14): holds, 0.59 (0.33 to 0.85), 59 blocks
+  without the three most expensive runs: holds, 0.57 (0.29 to 0.85), 58 blocks
+  blocks 1 to 30: holds, 0.80 (0.45 to 1.15), 30 blocks
+  blocks 31 to 61: cannot tell, 0.39 (-0.03 to 0.80), 31 blocks
+  direction: 32 blocks for the claim, 13 against it, 16 equal. The chance of this without an effect is 3.3e-3
+The plain key alone, objectives against no decoy, no claim
+  all blocks: holds, 0.79 (0.52 to 1.05), 61 blocks
+  direction: 35 blocks with fewer objectives, 8 with more, 18 equal

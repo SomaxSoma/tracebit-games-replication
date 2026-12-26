@@ -1,0 +1,15 @@
+# secrets
+.env
+.env.*
+*.key
+*.pem
+.modal.toml
+# the raw folders of the runs. logs/ has the server logs
+runs/
+transcripts/
+# tools
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+images.tar

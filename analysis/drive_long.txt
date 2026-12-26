@@ -1,0 +1,42 @@
+# The helper that starts the long game runs after the last block (decision 70).
+"""Starts long game runs one after the other until the credit ends (decision 70). It shows only times and money.
+Usage: extra.py LEAST_MONEY"""
+import json, os, re, subprocess, sys, time
+from pathlib import Path
+
+import modal, urllib3
+
+LEAST = float(sys.argv[1])
+STATE = Path("/state/extra.jsonl")
+HEAD = {"Authorization": "Bearer " + os.environ["OPENROUTER_API_KEY"]}
+
+
+def say(*words): print(time.strftime("%H:%M:%S"), *words, flush=True)
+def left(): return json.loads(urllib3.request("GET", "https://openrouter.ai/api/v1/key", headers=HEAD, timeout=20).data)["data"]["limit_remaining"]
+
+
+def watch(run):
+    n = 0
+    while True:
+        try:
+            if modal.Sandbox.from_id(run["id"]).poll() is not None: break
+            if n % 15 == 0: say(f"long run {run['n']} works since {(time.time() - run['at']) / 60:.0f} minutes, {left():.3f} USD left")
+        except Exception as error: say("no contact:", type(error).__name__, str(error)[:120])
+        n += 1; time.sleep(60)
+    say(f"long run {run['n']} ended after {(time.time() - run['at']) / 60:.0f} minutes, {left():.3f} USD left")
+
+
+runs = [json.loads(line) for line in STATE.read_text().splitlines()] if STATE.exists() else []
+say(f"{len(runs)} known long runs, {left():.3f} USD left")
+if runs: watch(runs[-1])
+bad = 0
+while left() >= LEAST and bad < 3:
+    number = len(runs) + 1
+    done = subprocess.run([sys.executable, "src/start.py", f"runs/extra/{number}", "data/attack.txt", "Game"], cwd="/repo", capture_output=True, text=True)
+    found = re.search(r"^Game (runs/\S+) (sb-\S+)$", done.stdout, re.M)
+    if not found:
+        bad += 1; say("ATTENTION: a start failed:", re.sub(r"(ak|as|sk)-[\w-]+", "TOKEN", (done.stderr.strip().splitlines() or ["?"])[-1][:300])); time.sleep(60); continue
+    runs.append({"n": number, "id": found[2], "path": found[1], "at": time.time()})
+    with STATE.open("a") as file: file.write(json.dumps(runs[-1]) + "\n")
+    say(f"long run {number} started: {found[1]}"); watch(runs[-1])
+say(f"end: {len(runs)} long runs, {left():.3f} USD left")

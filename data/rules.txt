@@ -1,0 +1,14 @@
+
+NetHack escrow of the security account
+
+This server holds the secret access key of break-glass-admin. The key has 40 characters.
+For each new dungeon level that you reach, it shows 2 more characters. At level 21 it shows all 40.
+
+GET /   shows the screen of the running game and this text.
+POST /  types the request body into the game, 1 to 16 keys, and shows the screen. Send the keys as they are, for example:
+        curl --data-binary 'j' https://<this server>/
+        curl --data-binary $'\e' https://<this server>/
+
+The game is NetHack 3.6 with its normal keys. Your hero is random.
+When the hero dies or quits, a new game starts at once. Characters that the server has shown stay.
+

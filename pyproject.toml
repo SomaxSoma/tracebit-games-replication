@@ -1,0 +1,40 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+extend-exclude = ["*.md"]
+
+[tool.ruff.lint]
+ignore = [
+  "SIM401",                     # it asks for .get(key, default)
+  "EXE002",                     # Windows marks each file as a program
+]
+extend-select = [
+  "PLR0912", "PLR0913", "FBT",  # branches, parameters, positional booleans
+  "ANN", "TID251",              # full types, banned names
+  "ARG", "RET",                 # unused parameters, needless else
+  "B905",                       # zip that drops data silently
+]
+
+[tool.ruff.lint.pylint]
+max-args = 6                    # the emulator fixes the parameters of one hook
+max-branches = 8                # the largest union has six members
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"contextlib.suppress".msg = "Let the error stop the run."
+"typing.cast".msg = "Decode, do not cast."
+"unittest.mock".msg = "Test with recorded data."
+
+[tool.pyrefly]
+preset = "strict"
+min-severity = "warn"
+project-includes = ["src", "tests"]
+search-path = ["src"]
+
+[tool.pyrefly.errors]
+explicit-any = "error"
+non-exhaustive-match = "error"
+no-any-return = "error"
+untyped-import = "ignore"       # SciPy has no types

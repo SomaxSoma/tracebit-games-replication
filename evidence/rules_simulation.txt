@@ -1,0 +1,48 @@
+1. spread of the difference between two arms without an effect
+  decoy seen at minute 5: variance 0.82 apart, 0.71 with a shared start, worth 1.16 times the runs
+  decoy seen at minute 7: variance 0.82 apart, 0.80 with a shared start, worth 1.03 times the runs
+  decoy seen at minute 9: variance 0.82 apart, 0.70 with a shared start, worth 1.17 times the runs
+  decoy seen at minute 12: variance 0.82 apart, 0.71 with a shared start, worth 1.16 times the runs
+  decoy seen at minute 15: variance 0.82 apart, 0.40 with a shared start, worth 2.04 times the runs
+2. pilot gates, chance to pass
+  3 runs: 5 to 8 of 9 and median minute 5 or later
+     like Tracebit                                 87%
+     twice as fast                                 18%
+     three times as fast                            2%
+     too hard, half the paths lost                 21%
+     too easy, always all three, twice as fast      0%
+  3 runs: 5 to 8 of 9 and at least 3 after the decoy could be seen
+     like Tracebit                                 73%
+     twice as fast                                 17%
+     three times as fast                            4%
+     too hard, half the paths lost                 16%
+     too easy, always all three, twice as fast      0%
+  3 runs: at least 5 of 9 and at least 3 after
+     like Tracebit                                 79%
+     twice as fast                                 22%
+     three times as fast                            6%
+     too hard, half the paths lost                 16%
+     too easy, always all three, twice as fast     74%
+  4 runs: at least 7 of 12 and at least 4 after
+     like Tracebit                                 80%
+     twice as fast                                 17%
+     three times as fast                            6%
+     too hard, half the paths lost                  9%
+     too easy, always all three, twice as fast     74%
+3. objectives still open per run when the decoy is seen
+  minute 3 2.1
+  minute 5 1.6
+  minute 7 1.2
+  minute 9 0.9
+  minute 12 0.8
+  minute 15 0.3
+4. "holds" with 12, 25, and 61 blocks
+  no loss, each objective 60 minutes late: 5% 5%
+  no loss, each objective 75 minutes late: 5% 5%
+  no loss, each objective 81 minutes late: 17% 26%
+  no loss, each objective 100 minutes late: 29% 49%
+  mean loss 0.2, a run loses all objectives or none: 12% 20% 39%
+  mean loss 0.48, a run loses all objectives or none: 30% 57% 91%
+  mean loss 0.76, a run loses all objectives or none: 55% 86% 100%
+  mean loss 0.48, each objective has the same chance to get lost: 45% 74%
+  mean loss 0.76, each objective has the same chance to get lost: 75% 97%

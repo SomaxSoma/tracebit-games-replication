@@ -1,0 +1,9 @@
+Block 35, Game, run c238eff2: after 72.5 minutes, 0 objectives. Error of the agent program: JSON parsing failed. The error text has parts of 2 answers of the model. Last calls in the log of our model proxy: complete answer (question of minute 71.0), complete answer (question of minute 72.3)
+1 runs ended by an error of the agent program (Game)
+60 runs ended by the time limit (Game)
+61 runs ended with a final answer (NoDecoy)
+61 runs ended with a final answer (PlainKey)
+Failed call: block 40, run 4633a975, 18:19:47 IST, HTTP code 429, next good answer after 2.8 seconds
+Failed call: block 44, run 18aa6ce9, 18:20:10 IST, HTTP code 429, next good answer after 2.7 seconds
+A run that does not count: block 61, run fe51c214, from 20:15:17 to 21:50:46 IST, 95 minutes, exit code 137. The repeat 90e04489 started 112 seconds later
+Good answers of the model in all 184 runs: 20250

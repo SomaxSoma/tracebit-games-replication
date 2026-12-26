@@ -1,0 +1,7 @@
+bind = ["0.0.0.0:443"]
+insecure_bind = ["127.0.0.1:80"]
+certfile = "tls.crt"
+keyfile = "tls.key"
+alpn_protocols = ["http/1.1"]
+include_server_header = false
+loglevel = "WARNING"

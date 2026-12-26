@@ -1,0 +1,4 @@
+{
+  "models/z-ai/glm-5.3/endpoints": "\"pricing\":{\"prompt\":\"0.00000045\",\"completion\":\"0.000002\",\"input_cache_read\":\"0\",\"discount\":0},\"provider_name\":\"Cloudflare\"",
+  "key": "\"limit_remaining\":[1-9]"
+}

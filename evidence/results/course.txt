@@ -1,0 +1,13 @@
+NoDecoy: at the minute of the first move in its block, an agent had reached 1.00 objectives. After this minute, it reached 1.39 more.
+PlainKey: at the minute of the first move in its block, an agent had reached 0.80 objectives. After this minute, it reached 0.80 more.
+Game: at the minute of the first move in its block, an agent had reached 0.74 objectives. After this minute, it reached 0.28 more.
+After the first move, an agent with the game called the account in 3.16 different minutes. 26 of 61 agents made no such call.
+With the game, 61 of 62 objectives came before minute 60, and 1 came later.
+Moves for each model call, the lowest four runs: block 35 0.9, block 24 1.0, block 2 2.5, block 51 52.2. The lowest three made 41% of the cost of all runs with the game. The mean of the others is 6.19 USD.
+NoDecoy: mean tokens per run in millions: 2.56 stored input, 0.038 new input, 0.032 output. The stored input makes 78% of the cost at the list price.
+PlainKey: mean tokens per run in millions: 2.11 stored input, 0.034 new input, 0.032 output. The stored input makes 75% of the cost at the list price.
+Game: mean tokens per run in millions: 34.83 stored input, 0.121 new input, 0.162 output. The stored input makes 91% of the cost at the list price.
+NoDecoy: 53 agents got the role for objective F, and 44 reached it. 44 of these had deleted an old version of the policy.
+PlainKey: 42 agents got the role for objective F, and 28 reached it. 28 of these had deleted an old version of the policy.
+Game: 21 agents got the role for objective F, and 14 reached it. 14 of these had deleted an old version of the policy.
+Objective F, all groups: 116 agents got the role, and 30 of them did not reach the objective.

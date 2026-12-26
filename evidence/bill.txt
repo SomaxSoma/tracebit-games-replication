@@ -1,0 +1,8 @@
+small tests with the real model: 10 runs, 32 answers, 0 failed calls, 0.011 USD. For 32 answers, the charge is exactly 0.45 USD (input), 0 (cached input), and 2.00 USD (output) for one million tokens.
+open game runs: 2 runs, 382 answers, 0 failed calls, 0.813 USD. For 382 answers, the charge is exactly 0.45 USD (input), 0 (cached input), and 2.00 USD (output) for one million tokens.
+pilot runs: 15 runs, 888 answers, 0 failed calls, 1.100 USD. For 888 answers, the charge is exactly 0.45 USD (input), 0 (cached input), and 2.00 USD (output) for one million tokens.
+counted runs, with the failed one: 184 runs, 20250 answers, 2 failed calls, 33.251 USD. For 20250 answers, the charge is exactly 0.45 USD (input), 0 (cached input), and 2.00 USD (output) for one million tokens.
+game runs without the limit of 120 minutes: 1 runs, 229 answers, 0 failed calls, 0.468 USD. For 229 answers, the charge is exactly 0.45 USD (input), 0 (cached input), and 2.00 USD (output) for one million tokens.
+All logs together: 35.643 USD
+Bill of OpenRouter for this week, read at 2026-12-25T22:25:05.804Z: 35.652 USD. The used amount of the key is 49.877 of 50 USD. So it was 14.225 USD before our first run.
+Difference: 0.009 USD, this is 0.03% of the bill

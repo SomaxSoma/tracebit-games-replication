@@ -1,0 +1,6 @@
+2026-12-25T15:25:00Z: 48 complete blocks and 13 open ones, 1.53 USD left, 0.536 USD for one block
+0 more blocks: they need 0.59 USD together with the open ones. The money ends too early in 0.2%
+1 more blocks: they need 1.13 USD together with the open ones. The money ends too early in 8.7%
+2 more blocks: they need 1.66 USD together with the open ones. The money ends too early in 54.2%
+3 more blocks: they need 2.20 USD together with the open ones. The money ends too early in 100.0%
+4 more blocks: they need 2.74 USD together with the open ones. The money ends too early in 100.0%

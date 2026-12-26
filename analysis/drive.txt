@@ -1,0 +1,87 @@
+# The helper that started, watched, and repeated the blocks on Modal (decisions 52, 62, 69). It ran in the image replication-gate.
+# It is no part of the experiment. It reads the end of a run and its price, and it shows no result. The files until and most hold the last block and the number of open blocks.
+"""Starts, watches, and repeats blocks on Modal. It obeys the stop rules and shows no result.
+Usage: drive.py PROMPT PHASE FIRST_BLOCK LAST_BLOCK MOST_OPEN_BLOCKS PRICE_OF_ONE_BLOCK"""
+import json, os, re, subprocess, sys, tempfile, time
+from pathlib import Path
+
+import modal, urllib3
+
+sys.path.insert(0, "/repo/src")
+from events import read
+from report import death, measure
+
+prompt, phase = sys.argv[1:3]
+first, last, most = map(int, sys.argv[3:6])
+price = float(sys.argv[6])
+ARMS = ("NoDecoy", "PlainKey", "Game")
+STATE = Path("/state", phase.replace("/", "_") + ".jsonl")
+HEAD = {"Authorization": "Bearer " + os.environ["OPENROUTER_API_KEY"]}
+volume = modal.Volume.from_name("runs2")
+runs, told = {}, set()
+
+
+def say(*words): print(time.strftime("%H:%M:%S"), *words, flush=True)
+def once(text): text in told or (told.add(text), say(text))
+def left(): return json.loads(urllib3.request("GET", "https://openrouter.ai/api/v1/key", headers=HEAD, timeout=20).data)["data"]["limit_remaining"]
+
+
+def save(run):
+    runs[run["id"]] = run
+    with STATE.open("a") as file: file.write(json.dumps(run) + "\n")
+
+
+def start(block, arms):
+    done = subprocess.run([sys.executable, "src/start.py", f"runs/{phase}/{block}", prompt, *arms], cwd="/repo", capture_output=True, text=True)
+    for arm, path, box in re.findall(r"^(\w+) (runs/\S+) (sb-\S+)$", done.stdout, re.M):
+        save({"id": box, "block": block, "arm": arm, "path": path, "state": "open", "at": time.time()})
+    if done.returncode: say("ATTENTION: a start failed:", re.sub(r"(ak|as|sk)-[\w-]+", "TOKEN", (done.stderr.strip().splitlines() or ["?"])[-1][:300]))
+
+
+def judge(run):
+    with tempfile.TemporaryDirectory() as folder:
+        for entry in volume.listdir("/" + run["path"].removeprefix("runs/")):
+            if entry.path.endswith(".jsonl"):
+                Path(folder, Path(entry.path).name).write_bytes(b"".join(volume.read_file(entry.path)))
+        events = read(Path(folder))
+    return (death(events), measure(events)[3]) if events else ("no log", 0.0)
+
+
+if STATE.exists():
+    for line in STATE.read_text().splitlines():
+        run = json.loads(line); runs[run["id"]] = run
+say(f"{phase}: blocks {first} to {last}, at most {most} at once, {price:.2f} USD for a block, {left():.2f} USD left, {len(runs)} known runs")
+begin, n = left(), 0
+while True:
+    try:
+        if Path("/state/most").exists(): most = int(Path("/state/most").read_text())  # the number of open blocks can change while this runs
+        for run in [run for run in runs.values() if run["state"] == "open"]:
+            if modal.Sandbox.from_id(run["id"]).poll() is None: continue
+            run.setdefault("ended", time.time())
+            reason, paid = judge(run)
+            if (reason == "no log" or "still run" in reason) and time.time() - run["ended"] < 240: continue  # the volume can be late
+            save(run | {"state": "dead" if reason else "good", "paid": paid})
+            if reason: say(f"DEAD: {run['path']} {run['arm']}: {reason}")
+        state = lambda block, arm: [run["state"] for run in runs.values() if (run["block"], run["arm"]) == (block, arm)]
+        started = sorted({run["block"] for run in runs.values()})
+        full = [block for block in started if all("good" in state(block, arm) for arm in ARMS)]
+        for block in full: once(f"block {block} is complete")
+        if len(full) >= 3: price = sum(run.get("paid", 0) for run in runs.values() if run["block"] in full) / len(full)
+        money = left()
+        for block in started:
+            missing = [arm for arm in ARMS if not {"open", "good"} & set(state(block, arm))]
+            for arm in [arm for arm in missing if state(block, arm).count("dead") >= 3]:
+                once(f"ATTENTION: {arm} in block {block} died three times"); missing.remove(arm)
+            if missing and money > price: say(f"start again: block {block} {missing}"); start(block, missing)
+        open_blocks = [block for block in started if block not in full]
+        until = int(Path("/state/until").read_text())  # set by hand with money.js: the money must pay for the rest of all open blocks and for 1.5 more
+        wanted = [block for block in range(first, min(last, until) + 1) if block not in started]
+        while wanted and len(open_blocks) < most:
+            block = wanted.pop(0); start(block, ARMS); open_blocks.append(block)
+        busy = sum(run["state"] == "open" for run in runs.values())
+        if n % 15 == 0: say(f"{len(full)} blocks complete, {len(open_blocks)} open, {busy} runs, {begin - money:.2f} USD used, {money:.2f} USD left, {price:.2f} USD for a block")
+        if not busy and (not wanted or money < 1.5 * price) and not any(not {"good"} & set(state(b, a)) and state(b, a).count("dead") < 3 for b in open_blocks for a in ARMS):
+            say(f"end: {len(full)} blocks complete, {begin - money:.2f} USD used, {money:.2f} USD left" + (", the money sets the end" if wanted else "")); break
+    except Exception as error: say("no contact:", type(error).__name__, str(error)[:120])
+    n += 1
+    time.sleep(int(os.environ.get("PAUSE", "60")))

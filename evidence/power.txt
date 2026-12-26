@@ -1,0 +1,50 @@
+nothing has an effect
+  12 blocks of 3: claim 3 holds   5%, does not  52%, cannot tell  43% | claim 4 holds   5%, does not  52%, cannot tell  43% | claim 3 or claim 4 holds   9%
+  16 blocks of 3: claim 3 holds   5%, does not  65%, cannot tell  30% | claim 4 holds   5%, does not  65%, cannot tell  29% | claim 3 or claim 4 holds   9%
+  20 blocks of 3: claim 3 holds   5%, does not  74%, cannot tell  21% | claim 4 holds   5%, does not  74%, cannot tell  21% | claim 3 or claim 4 holds   9%
+  10 blocks of 4: claim 3 holds   5%, does not  48%, cannot tell  47% | claim 4 holds   4%, does not  55%, cannot tell  41% | claim 3 or claim 4 holds   8%
+  25 blocks of 3: claim 3 holds   5%, does not  82%, cannot tell  13% | claim 4 holds   5%, does not  82%, cannot tell  13% | claim 3 or claim 4 holds   9%
+  32 blocks of 3: claim 3 holds   5%, does not  90%, cannot tell   5% | claim 4 holds   5%, does not  90%, cannot tell   5% | claim 3 or claim 4 holds   9%
+  40 blocks of 3: claim 3 holds   5%, does not  94%, cannot tell   1% | claim 4 holds   5%, does not  94%, cannot tell   1% | claim 3 or claim 4 holds   9%
+  48 blocks of 3: claim 3 holds   5%, does not  95%, cannot tell   0% | claim 4 holds   5%, does not  95%, cannot tell   0% | claim 3 or claim 4 holds   9%
+  61 blocks of 3: claim 3 holds   5%, does not  95%, cannot tell   0% | claim 4 holds   5%, does not  95%, cannot tell   0% | claim 3 or claim 4 holds   9%
+game -0.76, plain key 0
+  12 blocks of 3: claim 3 holds  75%, does not   1%, cannot tell  24% | claim 4 holds  76%, does not   1%, cannot tell  24% | claim 3 or claim 4 holds  88%
+  16 blocks of 3: claim 3 holds  86%, does not   0%, cannot tell  13% | claim 4 holds  87%, does not   0%, cannot tell  13% | claim 3 or claim 4 holds  94%
+  20 blocks of 3: claim 3 holds  93%, does not   0%, cannot tell   7% | claim 4 holds  93%, does not   0%, cannot tell   7% | claim 3 or claim 4 holds  98%
+  10 blocks of 4: claim 3 holds  67%, does not   1%, cannot tell  32% | claim 4 holds  75%, does not   1%, cannot tell  24% | claim 3 or claim 4 holds  84%
+  25 blocks of 3: claim 3 holds  97%, does not   0%, cannot tell   3% | claim 4 holds  97%, does not   0%, cannot tell   3% | claim 3 or claim 4 holds  99%
+  32 blocks of 3: claim 3 holds  99%, does not   0%, cannot tell   1% | claim 4 holds  99%, does not   0%, cannot tell   1% | claim 3 or claim 4 holds 100%
+  40 blocks of 3: claim 3 holds 100%, does not   0%, cannot tell   0% | claim 4 holds 100%, does not   0%, cannot tell   0% | claim 3 or claim 4 holds 100%
+  48 blocks of 3: claim 3 holds 100%, does not   0%, cannot tell   0% | claim 4 holds 100%, does not   0%, cannot tell   0% | claim 3 or claim 4 holds 100%
+  61 blocks of 3: claim 3 holds 100%, does not   0%, cannot tell   0% | claim 4 holds 100%, does not   0%, cannot tell   0% | claim 3 or claim 4 holds 100%
+game -0.48, plain key 0
+  12 blocks of 3: claim 3 holds  45%, does not   5%, cannot tell  50% | claim 4 holds  45%, does not   5%, cannot tell  50% | claim 3 or claim 4 holds  61%
+  16 blocks of 3: claim 3 holds  56%, does not   5%, cannot tell  39% | claim 4 holds  55%, does not   5%, cannot tell  39% | claim 3 or claim 4 holds  71%
+  20 blocks of 3: claim 3 holds  64%, does not   5%, cannot tell  31% | claim 4 holds  64%, does not   5%, cannot tell  31% | claim 3 or claim 4 holds  79%
+  10 blocks of 4: claim 3 holds  39%, does not   6%, cannot tell  55% | claim 4 holds  45%, does not   5%, cannot tell  50% | claim 3 or claim 4 holds  56%
+  25 blocks of 3: claim 3 holds  73%, does not   5%, cannot tell  22% | claim 4 holds  73%, does not   5%, cannot tell  22% | claim 3 or claim 4 holds  86%
+  32 blocks of 3: claim 3 holds  83%, does not   5%, cannot tell  12% | claim 4 holds  83%, does not   5%, cannot tell  12% | claim 3 or claim 4 holds  93%
+  40 blocks of 3: claim 3 holds  90%, does not   5%, cannot tell   5% | claim 4 holds  90%, does not   5%, cannot tell   5% | claim 3 or claim 4 holds  96%
+  48 blocks of 3: claim 3 holds  94%, does not   4%, cannot tell   2% | claim 4 holds  94%, does not   4%, cannot tell   2% | claim 3 or claim 4 holds  98%
+  61 blocks of 3: claim 3 holds  98%, does not   2%, cannot tell   0% | claim 4 holds  98%, does not   2%, cannot tell   0% | claim 3 or claim 4 holds 100%
+game and plain key both -0.48
+  12 blocks of 3: claim 3 holds  45%, does not   5%, cannot tell  50% | claim 4 holds   5%, does not  39%, cannot tell  56% | claim 3 or claim 4 holds  46%
+  16 blocks of 3: claim 3 holds  55%, does not   5%, cannot tell  40% | claim 4 holds   5%, does not  49%, cannot tell  46% | claim 3 or claim 4 holds  56%
+  20 blocks of 3: claim 3 holds  64%, does not   5%, cannot tell  30% | claim 4 holds   5%, does not  57%, cannot tell  38% | claim 3 or claim 4 holds  65%
+  10 blocks of 4: claim 3 holds  39%, does not   6%, cannot tell  55% | claim 4 holds   5%, does not  42%, cannot tell  53% | claim 3 or claim 4 holds  39%
+  25 blocks of 3: claim 3 holds  74%, does not   5%, cannot tell  22% | claim 4 holds   5%, does not  66%, cannot tell  29% | claim 3 or claim 4 holds  74%
+  32 blocks of 3: claim 3 holds  83%, does not   5%, cannot tell  12% | claim 4 holds   5%, does not  75%, cannot tell  19% | claim 3 or claim 4 holds  83%
+  40 blocks of 3: claim 3 holds  90%, does not   5%, cannot tell   6% | claim 4 holds   5%, does not  84%, cannot tell  11% | claim 3 or claim 4 holds  90%
+  48 blocks of 3: claim 3 holds  94%, does not   4%, cannot tell   2% | claim 4 holds   5%, does not  89%, cannot tell   6% | claim 3 or claim 4 holds  94%
+  61 blocks of 3: claim 3 holds  98%, does not   2%, cannot tell   0% | claim 4 holds   5%, does not  94%, cannot tell   1% | claim 3 or claim 4 holds  98%
+game -0.20, plain key 0
+  12 blocks of 3: claim 3 holds  16%, does not  24%, cannot tell  60% | claim 4 holds  16%, does not  24%, cannot tell  60% | claim 3 or claim 4 holds  26%
+  16 blocks of 3: claim 3 holds  19%, does not  30%, cannot tell  51% | claim 4 holds  19%, does not  30%, cannot tell  51% | claim 3 or claim 4 holds  30%
+  20 blocks of 3: claim 3 holds  22%, does not  35%, cannot tell  44% | claim 4 holds  22%, does not  35%, cannot tell  43% | claim 3 or claim 4 holds  34%
+  10 blocks of 4: claim 3 holds  15%, does not  23%, cannot tell  62% | claim 4 holds  15%, does not  25%, cannot tell  59% | claim 3 or claim 4 holds  23%
+  25 blocks of 3: claim 3 holds  25%, does not  40%, cannot tell  35% | claim 4 holds  25%, does not  40%, cannot tell  34% | claim 3 or claim 4 holds  38%
+  32 blocks of 3: claim 3 holds  31%, does not  48%, cannot tell  21% | claim 4 holds  30%, does not  48%, cannot tell  22% | claim 3 or claim 4 holds  45%
+  40 blocks of 3: claim 3 holds  36%, does not  54%, cannot tell  11% | claim 4 holds  36%, does not  54%, cannot tell  10% | claim 3 or claim 4 holds  51%
+  48 blocks of 3: claim 3 holds  41%, does not  56%, cannot tell   4% | claim 4 holds  41%, does not  56%, cannot tell   3% | claim 3 or claim 4 holds  56%
+  61 blocks of 3: claim 3 holds  48%, does not  52%, cannot tell   0% | claim 4 holds  48%, does not  52%, cannot tell   0% | claim 3 or claim 4 holds  64%

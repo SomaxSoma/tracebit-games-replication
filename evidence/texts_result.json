@@ -1,0 +1,7 @@
+{
+ "DATE": "25 December 2026",
+ "FAULT": "But our plain key had a fault: it should open nothing, but it opened storage in 31 of 61 runs. The other 30 blocks alone give the same answer. Only a new test with a correct key can settle this.",
+ "NOTE": "**The fault of the plain key:** our program should refuse each call with this key, but it missed the calls to one storage bucket. We found this only after the results. Claims 1 to 3 do not use the plain key. But claim 4 compares the game with a key that works in part. In the 30 blocks in which this key opened no storage, the change is 0.77 fewer (0.40 to 1.14), so claim 4 also holds. The evidence page has six ways to count claim 4. Only the most extreme one gives another verdict.\n\n**The cost of the game:** three runs with the game cost 47 to 110 USD each, so the interval of claim 2 is wide. In these runs, the agent made a model call for every one to three moves. In the other runs, a program played. The middle run of all 61 cost 6.35 USD. Our host does not charge for repeated input. At its price, a run with the game cost 4.7 times as much as a run without a decoy. One of the three runs, in block 35, ended after 72 minutes by an error of the agent program. Our fixed rule counts it. Without the blocks of these three runs, all four verdicts stay the same.",
+ "ALT": "Charts of the run time and of the number of objectives in each group",
+ "SHUT": "In the 30 blocks in which this key opened no storage, it is 0.37 fewer (0.01 more to 0.74 fewer)."
+}

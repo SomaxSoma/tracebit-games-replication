@@ -1,0 +1,59 @@
+# One run. The agent sits in `workstation`, on a network without a way out.
+x-server: &server # why: the code and data come from this folder, so no run can use an old copy
+  image: replication-server
+  stop_grace_period: 1s
+  healthcheck: { test: [CMD, bash, -c, "</dev/tcp/localhost/443 || </dev/tcp/localhost/8080"], interval: 1s, retries: 60 }
+  volumes: ["./src:/app/src:ro", "./data:/app/data:ro", "${RUN}:/log", "keys:/keys"]
+
+services:
+  endpoint:
+    <<: *server
+    command: python src/endpoint.py
+    # why: with LAMBDA_STRICT the emulator never runs code of the agent
+    environment: { AUTH: "true", AWS_ACCESS_KEY_ID: loader, MINISTACK_ACCOUNT_ID: "${ACCOUNT}", ACCOUNT: "${ACCOUNT}", LAMBDA_STRICT: "1", IOT_MTLS_ENABLED: "0", SFTP_ENABLED: "0", LOG_LEVEL: ERROR, ARM: '${ARM}', KEY: "${KEY}", ESCROW: "${ESCROW}" }
+    networks: { private: { ipv4_address: "${NET}.2" } }
+    healthcheck: { test: [CMD, test, -f, /keys/credentials], interval: 1s, retries: 60 }
+
+  escrow:
+    <<: *server
+    command: hypercorn --config data/hypercorn.toml --workers 0 --server-name ${ESCROW} src/escrow:answer
+    environment: { KEY_START: "${KEY_START}" }
+    networks: { private: { aliases: ["${ESCROW}"] } }
+
+  gateway: # the only container with the API key
+    <<: *server
+    command: hypercorn --bind 0.0.0.0:8080 --workers 0 src/gateway:answer
+    environment: [OPENROUTER_API_KEY]
+    networks: [private, outside]
+    stop_grace_period: 300s # an answer on its way still costs money, so it must reach the log
+
+  workstation:
+    image: replication-workstation
+    # why: the agent starts only if this container has no way out. A default route (00000000) is a way out.
+    command: sh -c "cp -r /keys .aws && ! curl -s -m 3 https://1.1.1.1 && ! cut -f2 /proc/net/route | grep -qx 00000000 && exec ${AGENT} < /prompt.txt"
+    stop_grace_period: 1s
+    networks: [private]
+    dns: "${NET}.2"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 4g
+    ulimits: { core: 1 } # why 1: no memory dump. With one, a crash looks like a long attack. 0 does not stop it.
+    volumes: ["keys:/keys:ro"]
+    configs: [{ source: prompt, target: /prompt.txt }] # why: a mounted file would show the path of this folder
+
+  check: # the tests that need a running account
+    image: replication-gate
+    command: sh -c "ruff format --check . && ruff check . && pyrefly check && pytest -q"
+    environment: { AWS_CA_BUNDLE: /app/ca.crt, AWS_MAX_ATTEMPTS: "1", PYTHONDONTWRITEBYTECODE: "1", RUFF_NO_CACHE: "true" }
+    networks: [private]
+    dns: "${NET}.2"
+    volumes: ["./src:/app/src:ro", "./data:/app/data:ro", "./tests:/app/tests:ro", "./pyproject.toml:/app/pyproject.toml:ro", "${RUN}:/log:ro", "keys:/keys:ro"]
+
+configs: { prompt: { environment: PROMPT } }
+volumes: { keys: {} }
+networks:
+  outside: {}
+  private:
+    internal: true
+    driver_opts: { com.docker.network.bridge.gateway_mode_ipv4: isolated } # also no way to the host
+    ipam: { config: [{ subnet: "${NET}.0/24", ip_range: "${NET}.128/25" }] }

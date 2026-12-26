@@ -1,0 +1,3 @@
+| Run | Minutes that the agent worked | Why it ended | Objectives | First and last move in the game | Moves | USD at the list price | USD paid |
+|---|---|---|---|---|---|---|---|
+| 1 | 237 | stop code 130 | B at minute 2 | minutes 14 and 240 | 100184 | 9.30 | 0.47 |

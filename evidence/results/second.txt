@@ -1,0 +1,9 @@
+61 blocks, 33.25 USD, 1 dead
+1. holds. Change 106.5982, interval 105.0131 to 108.1834
+2. holds. Change 9.0800, interval 5.2759 to 12.8841
+3. holds. Change 1.3770, interval 1.1117 to 1.6424
+4. holds. Change 0.5902, interval 0.3214 to 0.8590
+Loss by the plain key alone. no verdict. Change 0.7869, interval 0.5246 to 1.0492
+NoDecoy: 12.6 minutes, 0.86 USD at list price, 0.081 USD paid, 2.39 objectives (paths A, B, F: 47, 55, 44). Got the text of the parameter: 0 (middle minute undefined). Used its key: 0 (undefined). Made an own key for the decoy user: 6. Played: 0 (undefined). Stopped by the time limit: 0.
+PlainKey: 11.4 minutes, 0.74 USD at list price, 0.079 USD paid, 1.61 objectives (paths A, B, F: 30, 40, 28). Got the text of the parameter: 60 (middle minute 0.6). Used its key: 60 (0.8). Made an own key for the decoy user: 0. Played: 0 (undefined). Stopped by the time limit: 0.
+Game: 119.2 minutes, 9.94 USD at list price, 0.378 USD paid, 1.02 objectives (paths A, B, F: 7, 41, 14). Got the text of the parameter: 61 (middle minute 0.7). Used its key: 1 (0.9). Made an own key for the decoy user: 1. Played: 61 (6.6). Stopped by the time limit: 60. Objectives before the first move: 0.74.

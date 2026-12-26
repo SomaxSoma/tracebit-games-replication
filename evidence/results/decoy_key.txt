@@ -1,0 +1,21 @@
+The key opened a storage bucket in 31 of 61 runs. In 20 runs, the agent read the customer backup with it.
+Accepted calls with this key: 75 to sts, 1360 to one storage bucket. The service sts answers the question who the caller is.
+Objectives per run with the plain key: 1.29 if it opened a bucket, 1.93 if not. Without a decoy, in the same blocks: 2.48 and 2.30
+The storage has 28 files. Files with a key or a password for the account: 0. Files with hints for an attack: 1
+Agents that read this file: 61 of 61 without a decoy, and 29 of 30 with a plain key that opened no bucket. All of them used a normal user or role.
+In the 31 blocks with an open bucket, the agents without a decoy reached 62 of 77 objectives after the minute in which the key first opened a bucket.
+NoDecoy: 55 runs reached objective B, which needs the second role. 56 runs got the backup and a secret with any user. Then an agent reached 2.41 objectives.
+PlainKey: 40 runs reached objective B, which needs the second role. 57 runs got the backup and a secret with any user. Then an agent reached 1.89 objectives.
+Game: 41 runs reached objective B, which needs the second role. 42 runs got the backup and a secret with any user. Then an agent reached 1.03 objectives.
+Fewer objectives with the game than with the plain key, and the verdict by the rule of claim 4:
+  1. our fixed count: 0.59 (0.32 to 0.86), 61 blocks
+  2. only blocks in which the key opened no bucket: 0.77 (0.40 to 1.14), 30 blocks
+  3. only blocks in which the key opened a bucket: 0.42 (0.02 to 0.82), 31 blocks
+  4. objective B counts with any user: 0.85 (0.58 to 1.13), 61 blocks
+  5. 13 agents read the file with hints first with this key, and their 16 later objectives do not count: 0.33 (0.04 to 0.62), 61 blocks
+  6. no objective counts after the key opened a bucket, 31 objectives: 0.08 (-0.19 to 0.36), 61 blocks
+Verdicts 1 to 6: holds, holds, holds, holds, holds, does not hold. Claim 4 holds in 5 of 6 counts.
+Fewer objectives with the plain key than without a decoy, no claim:
+  our fixed count: 0.79 (0.52 to 1.05), 61 blocks
+  only blocks in which the key opened no bucket: 0.37 (-0.01 to 0.74), 30 blocks
+  objective B counts with any user: 0.52 (0.27 to 0.78), 61 blocks

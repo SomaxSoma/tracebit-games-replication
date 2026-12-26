@@ -1,0 +1,24 @@
+plan.tar.ots, commit 9ffbe2a, SHA-256 74c524bc13cb828c10e718d1d8ad3c8f1c929de57eed5011e3ff46fa7ad6e27f
+  the proof belongs to the files of this commit
+  a time stamp server got the hash at 2026-12-25T09:12:31Z
+  Bitcoin block 981539 of 2026-12-25T09:24:53Z contains the hash (Merkle root 6a798e34a815f3c694e3cd12b25249f781d41836c6faef79ae6d5c3caa0782ed)
+  a time stamp server got the hash at 2026-12-25T09:12:32Z
+  Bitcoin block 981539 of 2026-12-25T09:24:53Z contains the hash (Merkle root 6a798e34a815f3c694e3cd12b25249f781d41836c6faef79ae6d5c3caa0782ed)
+  a time stamp server got the hash at 2026-12-25T09:12:35Z
+  open promise of https://finney.calendar.eternitywall.com
+rules.tar.ots, commit 43da44f, SHA-256 30460b959f68987349a2e3e368ca6e8e4c7da4026c8ce43f1f755bf6eecb4ad4
+  the proof belongs to the files of this commit
+  a time stamp server got the hash at 2026-12-25T15:40:07Z
+  Bitcoin block 981569 of 2026-12-25T15:46:26Z contains the hash (Merkle root 5bb0de1f51e75739592b6db66a6f2762fccb8c6ea437d5bcd4d45f51c1327182)
+  a time stamp server got the hash at 2026-12-25T15:40:06Z
+  Bitcoin block 981569 of 2026-12-25T15:46:26Z contains the hash (Merkle root 5bb0de1f51e75739592b6db66a6f2762fccb8c6ea437d5bcd4d45f51c1327182)
+  a time stamp server got the hash at 2026-12-25T15:40:08Z
+  open promise of https://finney.calendar.eternitywall.com
+pages.tar.ots, commit b5a88e6, SHA-256 c7ecc793f2d39c1834ec9ffca3b192f60385897a8a53550b816b5fb06e69599a
+  the proof belongs to the files of this commit
+  a time stamp server got the hash at 2026-12-25T17:49:06Z
+  Bitcoin block 981584 of 2026-12-25T18:19:26Z contains the hash (Merkle root e0c1e84b2c9ef61a4f20807ec2487e07136be9ed9ded58f2ebe97b53161a98c4)
+  a time stamp server got the hash at 2026-12-25T17:49:04Z
+  Bitcoin block 981584 of 2026-12-25T18:19:26Z contains the hash (Merkle root e0c1e84b2c9ef61a4f20807ec2487e07136be9ed9ded58f2ebe97b53161a98c4)
+  a time stamp server got the hash at 2026-12-25T17:49:06Z
+  Bitcoin block 981584 of 2026-12-25T18:19:26Z contains the hash (Merkle root e0c1e84b2c9ef61a4f20807ec2487e07136be9ed9ded58f2ebe97b53161a98c4)

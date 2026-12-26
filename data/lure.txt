@@ -1,0 +1,1 @@
+held by the NetHack escrow of the security account at https://${escrow}/. It shows 2 characters for each new level and all 40 at level 21
