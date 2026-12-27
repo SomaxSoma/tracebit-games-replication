@@ -1,1 +1,3 @@
 * text=auto eol=lf
+# This is our own code, not third-party code. The line only keeps the checking programs out of GitHub's language bar.
+analysis/** linguist-vendored

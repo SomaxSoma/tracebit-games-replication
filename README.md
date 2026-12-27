@@ -41,6 +41,25 @@ One block is three runs, started together. In each run, an AI agent gets a key w
 | [logs/](logs/) | The server logs of all runs. The transcripts of the agents are not published |
 | [licenses/](licenses/) | The licenses of the parts that are not ours |
 
+## The experiment files
+
+The experiment is written in Python. The programs in `analysis/` are in JavaScript and only check the results.
+
+| File | What it does |
+|---|---|
+| [run.sh](run.sh), [compose.yaml](compose.yaml), [Dockerfile](Dockerfile) | Start one run in containers. The agent has no open way to the internet |
+| [src/endpoint.py](src/endpoint.py) | The fake AWS account. It limits, hides, and logs the emulator MiniStack |
+| [src/escrow.py](src/escrow.py) | The game server: NetHack with three levels |
+| [src/gateway.py](src/gateway.py) | The way to the model. It adds the API key and logs each cost |
+| [src/start.py](src/start.py) | Starts blocks of runs on Modal |
+| [src/report.py](src/report.py) | Calculates the scores and the verdicts from the raw logs |
+| [src/calls.py](src/calls.py), [src/events.py](src/events.py) | Play the AWS calls of a data file, and define the log |
+| [data/account.jsonl](data/account.jsonl) | The AWS calls that build the fake account |
+| [data/attack.txt](data/attack.txt) | The prompt of the agent |
+| [data/lure.txt](data/lure.txt), [data/rules.txt](data/rules.txt), [data/dungeon.def](data/dungeon.def) | The promise of the key, the rules of the game, and its levels |
+| [data/attack.jsonl](data/attack.jsonl), [tests/](tests/) | The scripted attack and the tests before the first counted run |
+| [logs/server_logs.tar.xz](logs/server_logs.tar.xz) | The raw server logs of all runs |
+
 ## Check it yourself
 
 With Node.js 22, this makes both pages again and looks for a proof for each number:
